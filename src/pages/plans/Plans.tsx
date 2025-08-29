@@ -42,6 +42,7 @@ const Plans: React.FC = () => {
         <div className="plans-page" style={{ fontFamily: `Lexend, "Noto Sans", sans-serif` }}>
             <div>
                 <h2 className="plans-page-title">Plan Options</h2>
+                <div className="plans-page-hero"></div>
                 <div className="plan-list">
                     {plans.map(renderPlan)}
                 </div>
