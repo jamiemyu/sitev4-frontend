@@ -7,4 +7,5 @@
   "compilerOptions": {
     "jsx": "react-jsx", // Or "react", "preserve", etc.
   },
+  "sourceMap": true,
 }
