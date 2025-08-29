@@ -13,14 +13,11 @@ interface UsePlanDataReturn {
 }
 
 async function fetchDataWithAcceptHeader(url: string) {
-  const headers = new Headers();
-  headers.set('Accept', 'application/json');
+  //const headers = new Headers();
+  //headers.set('Accept', 'application/json');
   //headers.set('Access-Control-Allow-Origin', ORIGIN)
 
-  const response = await fetch(url, {
-    method: 'GET',
-    headers: headers,
-  });
+  const response = await fetch(url);
 
   if (!response.ok) {
     throw new Error(`HTTP error! status: ${response.status}`);
