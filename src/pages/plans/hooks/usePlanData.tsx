@@ -10,6 +10,22 @@ interface UsePlanDataReturn {
   refetch: () => Promise<void>;
 }
 
+async function fetchDataWithAcceptHeader(url: string) {
+  const headers = new Headers();
+  headers.set('Accept', 'application/json');
+
+  const response = await fetch(url, {
+    method: 'GET',
+    headers: headers,
+  });
+
+  if (!response.ok) {
+    throw new Error(`HTTP error! status: ${response.status}`);
+  }
+
+  return response;
+}
+
 export const usePlanData = (): UsePlanDataReturn => {
   const [rawPlans, setPlans] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
@@ -20,9 +36,8 @@ export const usePlanData = (): UsePlanDataReturn => {
       setLoading(true);
       setError(null);
       
-      const response = await fetch(COACHING_BACKEND_PLANS_API);
+      const response = await fetchDataWithAcceptHeader(COACHING_BACKEND_PLANS_API);
       const jsonData = await response.json();
-      console.log(jsonData)
       
       setPlans(jsonData);
     } catch (err) {
