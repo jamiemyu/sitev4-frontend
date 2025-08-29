@@ -15,7 +15,7 @@ interface UsePlanDataReturn {
 async function fetchDataWithAcceptHeader(url: string) {
   const headers = new Headers();
   headers.set('Accept', 'application/json');
-  headers.set('Access-Control-Allow-Origin', ORIGIN)
+  //headers.set('Access-Control-Allow-Origin', ORIGIN)
 
   const response = await fetch(url, {
     method: 'GET',
