@@ -39,9 +39,8 @@ const Plans: React.FC = () => {
     if (error) return <div>Error: {error}</div>;
 
     return (
-        <div className="plans-page" style={{ fontFamily: `Lexend, "Noto Sans", sans-serif` }}>
+        <div className="plans-page">
             <div>
-                <h2 className="plans-page-title">Plan Options</h2>
                 <div className="plans-page-hero"></div>
                 <div className="plan-list">
                     {plans.map(renderPlan)}

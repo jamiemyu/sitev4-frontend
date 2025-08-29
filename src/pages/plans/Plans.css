@@ -11,18 +11,6 @@
     width: 100%; 
 }
 
-.plans-page-title {
-    color: rgb(17 22 24 / var(--tw-text-opacity, 1));
-    font-weight: 700;
-    font-size: 1.125rem;
-    letter-spacing: -0.015em;
-    line-height: 1.25;
-    padding-bottom: 2rem;
-    padding-top: 2rem;
-    text-align: center;
-    --tw-text-opacity: 1;
-}
-
 .plans-page-hero {
     background-repeat: no-repeat;
     background-position: center;

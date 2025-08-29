@@ -1,0 +1,29 @@
+.menu {
+    align-items: center;
+    display: flex;
+    height: 1.5rem;
+    justify-content: center;
+    width: 1.5rem;
+}
+
+.menu-button {
+    color: rgb(93 123 137 / var(--tw-text-opacity, 1)); 
+    height: 1.25rem;
+    transition-duration: 300ms;
+    transition-property: transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --tw-text-opacity: 1;
+    width: 1.25rem;
+}
+
+.title {
+    color: rgb(17 22 24 / var(--tw-text-opacity, 1));
+    font-weight: 700;
+    font-size: 1.125rem;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+    text-align: center;
+    --tw-text-opacity: 1;
+}
