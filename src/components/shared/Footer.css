@@ -1,0 +1,27 @@
+.footer {
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    padding-top: 2.5rem;
+    text-align: center;
+}
+
+.footer-content {
+    color: rgb(93 123 137 / var(--tw-text-opacity, 1));    
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+    --tw-text-opacity: 1;
+}
+
+.link-button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}

@@ -1,0 +1,48 @@
+import { useState, useEffect, useMemo } from 'react';
+import { parsePlans, Plan } from '../PlanModel.tsx';
+
+const COACHING_BACKEND_PLANS_API = 'https://sitev4.vercel.app/api/plans'
+
+interface UsePlanDataReturn {
+  plans: Plan[];
+  loading: boolean;
+  error: string | null;
+  refetch: () => Promise<void>;
+}
+
+export const usePlanData = (): UsePlanDataReturn => {
+  const [rawPlans, setPlans] = useState<any[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  const fetchData = async () => {
+    try {
+      setLoading(true);
+      setError(null);
+      
+      const response = await fetch(COACHING_BACKEND_PLANS_API);
+      const jsonData = await response.json();
+      console.log(jsonData)
+      
+      setPlans(jsonData);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to fetch data');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  // Memoized computed values
+  const plans = useMemo(() => parsePlans(rawPlans), [rawPlans]);
+
+  return {
+    plans,
+    loading,
+    error,
+    refetch: fetchData
+  };
+};
