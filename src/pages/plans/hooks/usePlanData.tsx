@@ -1,5 +1,3 @@
-import cors from 'cors';
-
 import { useState, useEffect, useMemo } from 'react';
 import { parsePlans, Plan } from '../PlanModel.tsx';
 
