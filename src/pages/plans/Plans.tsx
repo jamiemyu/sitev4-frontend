@@ -36,7 +36,7 @@ const Plans: React.FC = () => {
     );
 
     if (loading) return <div>Loading...</div>;
-    if (error) return <div>Error: {error.message}</div>;
+    if (error) return <div>Error: {error}</div>;
 
     return (
         <div className="plans-page" style={{ fontFamily: `Lexend, "Noto Sans", sans-serif` }}>
