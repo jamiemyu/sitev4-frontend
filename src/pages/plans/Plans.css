@@ -17,14 +17,13 @@
     font-size: 1.125rem;
     letter-spacing: -0.015em;
     line-height: 1.25;
-    padding-bottom: 1rem;
-    padding-top: 3rem;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
     text-align: center;
     --tw-text-opacity: 1;
 }
 
 .plans-page-hero {
-    border-radius: 0.75rem;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
