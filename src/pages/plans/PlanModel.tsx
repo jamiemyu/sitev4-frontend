@@ -40,17 +40,20 @@ const formatShortPriceString = (price: string, pricingStrategy: PricingStrategy)
     return pricingStrategy == PricingStrategy.PRICING_STRATEGY_ONE_TIME ? shortPriceString : shortPriceString + '/month'
 }
 
-const formatDuration = (pricingStrategy: PricingStrategy): string => {
+const formatDuration = (pricingStrategy: PricingStrategy, planType: PlanType): string => {
     if (pricingStrategy == PricingStrategy.PRICING_STRATEGY_MONTHLY) {
-        return 'Ongoing, month-to-month'
+        return 'Ongoing, month-to-month';
     }
     if (pricingStrategy = PricingStrategy.PRICING_STRATEGY_ONE_TIME) {
-        return 'Delivered once at the start of a training block'
+        if (planType == PlanType.PLAN_TYPE_TWELVE_WEEK_MARATHON) {
+            return '12 weeks';
+        }
+        return 'Delivered once at the start of a training block';
     }
     return ''
 }
 
-interface ApiPlan {
+export interface ApiPlan {
     id: string;
     plan_type: string;
     price: string;
@@ -71,13 +74,14 @@ export interface Plan {
 // Transforms raw API to parsed format used for rendering.
 export const parsePlans = (rawPlans: ApiPlan[]): Plan[] => {
     return rawPlans.map(plan => {
+        const planType = toPlanType(plan.plan_type);
         const pricingStrategy = toPricingStrategy(plan.pricing_strategy);
         return (
             {
                 id: plan.id,
-                planType: toPlanType(plan.plan_type),
+                planType,
                 price: formatShortPriceString(plan.price, pricingStrategy),
-                duration: formatDuration(pricingStrategy),
+                duration: formatDuration(pricingStrategy, planType),
                 description: plan.description,
                 keyFeatures: plan.key_features,
             }
