@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { parsePlans, Plan } from '../PlanModel.tsx';
 
-const COACHING_BACKEND_PLANS_API = 'https://sitev4.vercel.app/api/plans'
+const COACHING_BACKEND_PLANS_API = 'https://sitev4.vercel.app/api/plans/'
 
 interface UsePlanDataReturn {
   plans: Plan[];
