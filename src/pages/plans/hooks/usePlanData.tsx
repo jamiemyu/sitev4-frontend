@@ -1,7 +1,11 @@
+import cors from 'cors';
+
 import { useState, useEffect, useMemo } from 'react';
 import { parsePlans, Plan } from '../PlanModel.tsx';
 
 const COACHING_BACKEND_PLANS_API = 'https://sitev4.vercel.app/api/plans/'
+const ORIGIN = 'https://jamieyu.contact';
+
 
 interface UsePlanDataReturn {
   plans: Plan[];
@@ -13,6 +17,7 @@ interface UsePlanDataReturn {
 async function fetchDataWithAcceptHeader(url: string) {
   const headers = new Headers();
   headers.set('Accept', 'application/json');
+  headers.set('Access-Control-Allow-Origin', ORIGIN)
 
   const response = await fetch(url, {
     method: 'GET',
