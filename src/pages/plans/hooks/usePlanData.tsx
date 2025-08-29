@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { parsePlans, Plan } from '../PlanModel.tsx';
 
 const COACHING_BACKEND_PLANS_API = 'https://sitev4.vercel.app/api/plans/'
-//const ORIGIN = 'https://jamieyu.contact';
+const ORIGIN = 'https://jamieyu.contact';
 
 
 interface UsePlanDataReturn {
@@ -13,11 +13,14 @@ interface UsePlanDataReturn {
 }
 
 async function fetchDataWithAcceptHeader(url: string) {
-  //const headers = new Headers();
-  //headers.set('Accept', 'application/json');
-  //headers.set('Access-Control-Allow-Origin', ORIGIN)
+  const headers = new Headers();
+  headers.set('Accept', 'application/json');
+  headers.set('Access-Control-Allow-Origin', ORIGIN)
+  //headers.set('Access-Control-Allow-Methods', 'GET, POST, HEAD, OPTIONS')
 
-  const response = await fetch(url);
+  const response = await fetch(url, {
+    headers,
+  });
 
   if (!response.ok) {
     throw new Error(`HTTP error! status: ${response.status}`);
