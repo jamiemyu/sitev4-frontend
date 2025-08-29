@@ -7,7 +7,7 @@
         },
         {
             "source": "/api/:path*",
-            "destination": "https://sitev4.vercel.app.com/api/:path*"
+            "destination": "https://sitev4-backend-l4eqlotfn-jamiemyus-projects.vercel.app/api/:path*"
         }
     ]
 }
