@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
-import { BookUser, Mail, NotebookPen, Menu, X } from 'lucide-react';
+import { BookUser, Undo2, Mail, Menu, NotebookPen, X } from 'lucide-react';
+import { PageName } from './NavigationModel';
 
 import './NavigationMenu.css';
 
@@ -11,7 +12,7 @@ interface NavigationMenuProps {
 const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [, setCurrentPageTitle] = useState('About');
-    const { navigateToPage }  = useNavigation();
+    const { navigateToPage } = useNavigation();
 
     const handleNavigation = (pageName: string) => {
         setCurrentPageTitle(pageName);
@@ -83,7 +84,14 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
                                 </button>
                             );
                         })}
+                        {/* Return to home */}
+                        <button className="w-full flex items-center space-x-4 px-4 py-4 transition-all duration-300 text-purple-100/60 hover:text-purple-100"
+                            onClick={() => handleNavigation(PageName.PAGE_NAME_HOME)}>
+                            <Undo2 />
+                            <h2>Return to Jamie's main site</h2>
+                        </button>
                     </nav>
+
                 </div>
             </div>
         </div>

@@ -715,6 +715,12 @@ video {
   margin-bottom: calc(1rem * var(--tw-space-y-reverse));
 }
 
+.space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
+}
+
 .rounded-full {
   border-radius: 9999px;
 }
@@ -799,6 +805,10 @@ video {
   padding: 2rem;
 }
 
+.p-2 {
+  padding: 0.5rem;
+}
+
 .px-4 {
   padding-left: 1rem;
   padding-right: 1rem;
@@ -862,6 +872,10 @@ video {
 
 .text-\[var\(--color-primary\)\] {
   color: var(--color-primary);
+}
+
+.text-purple-100\/60 {
+  color: rgb(213 195 210 / 0.6);
 }
 
 .underline {
@@ -1051,6 +1065,15 @@ button:focus-visible {
 .hover\:bg-raisin-light:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(213 195 210 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:text-purple-100\/60:hover {
+  color: rgb(213 195 210 / 0.6);
+}
+
+.hover\:text-purple-100:hover {
+  --tw-text-opacity: 1;
+  color: rgb(213 195 210 / var(--tw-text-opacity, 1));
 }
 
 .group:hover .group-hover\:translate-x-1 {
