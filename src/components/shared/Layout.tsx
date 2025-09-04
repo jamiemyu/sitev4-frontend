@@ -8,10 +8,12 @@ interface LayoutProps {
 
 const Layout: React.FC<LayoutProps> = ({ children }) => {
   return (
-    <div className="layout" style={{ fontFamily: `Lexend, "Noto Sans", sans-serif` }}>
+    <div style={{ fontFamily: `Lexend, "Noto Sans", sans-serif` }}>
       <main className="main-content">
         <Header />
-        {children}
+        <div className="p-4">
+          {children}
+        </div>
         <Footer />
       </main>
     </div>

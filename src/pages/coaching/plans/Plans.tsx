@@ -35,8 +35,8 @@ const Plans: React.FC = () => {
         </div>
     );
 
-    if (loading) return <div>Loading...</div>;
-    if (error) return <div>Error: {error}</div>;
+    if (loading) return <div className="text-raisin-medium font-medium">Loading...</div>;
+    if (error) return <div className="text-raisin-medium font-medium">Error: {error}</div>;
 
     return (
         <div className="plans-page">
