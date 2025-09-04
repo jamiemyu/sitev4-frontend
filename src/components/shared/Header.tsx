@@ -7,11 +7,13 @@ import './Header.css';
 const Header: React.FC = () => {
     const location = useLocation();
 
-    let title = 'About'
+    let title = 'Jamie Yu'
     if (location.pathname === '/coaching/plans') {
         title = 'Plan Options';
     } else if (location.pathname === '/coaching/contact') {
         title = 'Contact';
+    } else if (location.pathname === '/coaching/about') {
+        title = 'About';
     }
 
 
