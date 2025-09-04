@@ -8,9 +8,9 @@ const Header: React.FC = () => {
     const location = useLocation();
 
     let title = 'About'
-    if (location.pathname === '/plans') {
+    if (location.pathname === '/coaching/plans') {
         title = 'Plan Options';
-    } else if (location.pathname === '/contact') {
+    } else if (location.pathname === '/coaching/contact') {
         title = 'Contact';
     }
 
