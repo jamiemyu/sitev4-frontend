@@ -1,9 +1,13 @@
 import React from 'react';
+import ReactMarkdown from 'react-markdown';
+import resume from '../../assets/resume.md';
+
+import './Resume.css';
 
 const Resume: React.FC = () => {
   return (
-    <div>
-        <iframe src="https://drive.google.com/file/d/1Dt-3ist-bloqP2q8-Y-oEfPg4KBLZc1o/preview" width="100%" height="100vh"></iframe>
+    <div className="markdown p-4 text-[var(--color-secondary)]">
+      <ReactMarkdown children={resume}/>
     </div>
   );
 };

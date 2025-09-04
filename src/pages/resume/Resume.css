@@ -1,0 +1,29 @@
+.markdown h1 {
+    font-size: 2em;
+    padding: 1rem;
+}
+
+.markdown h2 {
+    padding: 0.5rem;
+    font-size: 1.5em;
+    text-align: left;
+}
+
+.markdown h3 {
+    padding: 0.5rem;
+}
+
+.markdown hr {
+    padding: 0.5rem;
+}
+
+.markdown ul {
+    list-style-type: disc;
+    text-align: left;
+    padding: 1rem;
+}
+
+.markdown p {
+    padding: 1rem;
+    text-align: left;
+}
