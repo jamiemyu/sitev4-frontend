@@ -13,8 +13,8 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/plans" element={<Plans />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/coaching/plans" element={<Plans />} />
+          <Route path="/coaching/contact" element={<Contact />} />
         </Routes>
       </Layout>
     </Router>
