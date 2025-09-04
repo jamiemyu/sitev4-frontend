@@ -1,6 +1,7 @@
 import React from 'react';
-import { usePlanData } from './hooks/usePlanData.tsx'
-import { Plan } from './PlanModel.tsx'
+import { usePlanData } from './hooks/usePlanData';
+import { Plan } from './PlanModel.tsx';
+import Loading from '../../../components/shared/Loading';
 
 import './Plans.css'
 
@@ -10,6 +11,7 @@ const Plans: React.FC = () => {
         loading,
         error,
     } = usePlanData();
+
 
     // Helper to render individual user
     const renderPlan = (plan: Plan) => (
@@ -35,7 +37,9 @@ const Plans: React.FC = () => {
         </div>
     );
 
-    if (loading) return <div className="text-raisin-medium font-medium">Loading...</div>;
+    if (loading) {
+        return <Loading color="#DD7230" />;
+    }
     if (error) return <div className="text-raisin-medium font-medium">Error: {error}</div>;
 
     return (
