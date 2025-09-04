@@ -12,6 +12,7 @@ enum PathName {
     PATH_NAME_CONTACT = "/coaching/contact",
     PATH_NAME_HOME = "/",
     PATH_NAME_PLAN_OPTIONS = "/coaching/plans",
+    PATH_NAME_RESUME = "/resume",
 }
 
 const COACHING_PREFIX = "/coaching";

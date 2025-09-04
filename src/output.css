@@ -752,6 +752,10 @@ video {
   border-color: rgb(81 62 69 / var(--tw-border-opacity, 1));
 }
 
+.border-raisin-light\/50 {
+  border-color: rgb(213 195 210 / 0.5);
+}
+
 .bg-purple-100 {
   --tw-bg-opacity: 1;
   background-color: rgb(213 195 210 / var(--tw-bg-opacity, 1));
@@ -876,6 +880,10 @@ video {
 
 .text-purple-100\/60 {
   color: rgb(213 195 210 / 0.6);
+}
+
+.text-\[var\(--color-secondary\)\] {
+  color: var(--color-secondary);
 }
 
 .underline {
@@ -1065,6 +1073,14 @@ button:focus-visible {
 .hover\:bg-raisin-light:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(213 195 210 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-raisin-light\/10:hover {
+  background-color: rgb(213 195 210 / 0.1);
+}
+
+.hover\:bg-raisin-light\/30:hover {
+  background-color: rgb(213 195 210 / 0.3);
 }
 
 .hover\:text-purple-100\/60:hover {
