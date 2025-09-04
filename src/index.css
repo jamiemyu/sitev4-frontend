@@ -6,9 +6,7 @@
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-
   color-scheme: light dark;
-
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -29,8 +27,13 @@ body {
 }
 
 h1 {
+  color: theme("colors.raisin.dark");
   font-size: 3.2em;
   line-height: 1.1;
+}
+
+p {
+  color: theme("colors.raisin.medium");
 }
 
 button {
