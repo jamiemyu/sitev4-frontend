@@ -4,6 +4,7 @@ enum PageName {
     PAGE_NAME_CONTACT = "Contact",
     PAGE_NAME_HOME = "Jamie Yu",
     PAGE_NAME_PLAN_OPTIONS = "Plan Options",
+    PAGE_NAME_RESUME = "Resume"
 }
 
 enum PathName {

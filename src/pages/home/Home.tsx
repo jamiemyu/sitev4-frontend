@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
+import { PageName } from '../../components/shared/NavigationModel';
 import { ChevronRight, Mail, Medal, ScrollText } from 'lucide-react';
 
 const Home: React.FC = () => {
@@ -12,9 +13,10 @@ const Home: React.FC = () => {
   };
 
   const homeItems = [
-    { name: 'Resume', icon: ScrollText, color: 'text-burnt-orange' },
-    { name: 'Coaching', icon: Medal, color: 'text-green' },
-    { name: 'Contact', icon: Mail, color: 'text-blue' },
+    { name: 'Resume', pageName: PageName.PAGE_NAME_RESUME, icon: ScrollText, color: 'text-burnt-orange' },
+    { name: 'Coaching', pageName: PageName.PAGE_NAME_ABOUT, icon: Medal, color: 'text-green' },
+    // TODO - Implement contact form.
+    // { name: 'Contact', icon: Mail, color: 'text-blue' },
   ];
 
   return (
@@ -24,7 +26,7 @@ const Home: React.FC = () => {
           const IconComponent = item.icon;
           return (
             <button key={item.name}
-              onClick={() => handleNavigation(item.name)}
+              onClick={() => handleNavigation(item.pageName)}
               className="flex items-center justify-between w-full bg-white shadow-md rounded-lg p-5 border border-raisin-light hover:bg-raisin-light transition-colors duration-200 ease-in-out">
               <div className="flex items-center gap-4">
                 <IconComponent className={`w-5 h-5 ${item.color} group-hover:scale-110 transition-transform duration-200`} />
