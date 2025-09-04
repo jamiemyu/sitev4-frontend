@@ -2,6 +2,8 @@ const colors = require('tailwindcss/colors')
 
 /** @type {import('tailwindcss').Config} */
 export default {
+  // TODO - Implement dark mode support.
+  darkMode: false,
   content: ["./src/**/*.{html,tsx}", "./src/**/**/*.{html,tsx}"],
   theme: {
     extend: {},

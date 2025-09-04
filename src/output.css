@@ -632,11 +632,6 @@ video {
   border-radius: 0.75rem;
 }
 
-.border-purple-500 {
-  --tw-border-opacity: 1;
-  border-color: rgb(96 67 91 / var(--tw-border-opacity, 1));
-}
-
 .bg-purple-100 {
   --tw-bg-opacity: 1;
   background-color: rgb(213 195 210 / var(--tw-bg-opacity, 1));
@@ -650,72 +645,16 @@ video {
   background-color: rgb(180 147 174 / 0.2);
 }
 
-.bg-purple-500 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(96 67 91 / var(--tw-bg-opacity, 1));
-}
-
-.bg-raisin-dark {
-  --tw-bg-opacity: 1;
-  background-color: rgb(58 44 50 / var(--tw-bg-opacity, 1));
-}
-
-.bg-raisin-dark\/10 {
-  background-color: rgb(58 44 50 / 0.1);
-}
-
-.bg-raisin-medium\/10 {
-  background-color: rgb(81 62 69 / 0.1);
-}
-
-.bg-raisin-light\/10 {
-  background-color: rgb(213 195 210 / 0.1);
-}
-
-.bg-raisin-light {
-  --tw-bg-opacity: 1;
-  background-color: rgb(213 195 210 / var(--tw-bg-opacity, 1));
-}
-
-.bg-raisin-medium {
-  --tw-bg-opacity: 1;
-  background-color: rgb(81 62 69 / var(--tw-bg-opacity, 1));
-}
-
-.bg-raisin-dark\/50 {
-  background-color: rgb(58 44 50 / 0.5);
-}
-
-.bg-raisin-dark\/20 {
-  background-color: rgb(58 44 50 / 0.2);
-}
-
-.bg-raisin-dark\/80 {
-  background-color: rgb(58 44 50 / 0.8);
-}
-
-.bg-raisin-light\/80 {
-  background-color: rgb(213 195 210 / 0.8);
-}
-
 .bg-raisin-light\/20 {
   background-color: rgb(213 195 210 / 0.2);
-}
-
-.p-6 {
-  padding: 1.5rem;
-}
-
-.p-8 {
-  padding: 2rem;
 }
 
 .p-4 {
   padding: 1rem;
 }
 
-.p-12 {
-  padding: 3rem;
+.p-6 {
+  padding: 1.5rem;
 }
 
 .px-4 {
@@ -741,18 +680,6 @@ video {
   font-weight: 500;
 }
 
-.font-normal {
-  font-weight: 400;
-}
-
-.font-semibold {
-  font-weight: 600;
-}
-
-.italic {
-  font-style: italic;
-}
-
 .text-blue {
   --tw-text-opacity: 1;
   color: rgb(72 130 134 / var(--tw-text-opacity, 1));
@@ -772,19 +699,9 @@ video {
   color: rgb(213 195 210 / 0.8);
 }
 
-.text-raisin-dark {
-  --tw-text-opacity: 1;
-  color: rgb(58 44 50 / var(--tw-text-opacity, 1));
-}
-
 .text-raisin-medium {
   --tw-text-opacity: 1;
   color: rgb(81 62 69 / var(--tw-text-opacity, 1));
-}
-
-.text-raisin-light {
-  --tw-text-opacity: 1;
-  color: rgb(213 195 210 / var(--tw-text-opacity, 1));
 }
 
 .shadow-lg {
@@ -888,17 +805,8 @@ video {
   background-color: rgb(219 203 216 / 0.1);
 }
 
-.hover\:bg-raisin-light\/10:hover {
-  background-color: rgb(213 195 210 / 0.1);
-}
-
 .hover\:bg-raisin-dark\/10:hover {
   background-color: rgb(58 44 50 / 0.1);
-}
-
-.focus\:border-purple-500:focus {
-  --tw-border-opacity: 1;
-  border-color: rgb(96 67 91 / var(--tw-border-opacity, 1));
 }
 
 .group:hover .group-hover\:translate-x-1 {
