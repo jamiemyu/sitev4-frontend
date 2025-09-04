@@ -4,7 +4,7 @@ const colors = require('tailwindcss/colors')
 export default {
   // TODO - Implement dark mode support.
   darkMode: 'false',
-  content: ["./src/**/*.{html,tsx}", "./src/**/**/*.{html,tsx}"],
+  content: ["./src/*.{html}", "./src/**/*.{html,tsx}", "./src/**/**/*.{html,tsx}"],
   theme: {
     extend: {},
     colors: {
