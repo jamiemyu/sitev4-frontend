@@ -11,7 +11,7 @@ const Header: React.FC = () => {
     const title = getPageNameFromPath(location.pathname);
 
     return (
-        <header style={{ backgroundColor: 'white' }}>
+        <header >
             <div className="header">
                 <h2 className="title text-raisin-medium">{title}</h2>
                 <NavigationMenu currentPageTitle={title} />
