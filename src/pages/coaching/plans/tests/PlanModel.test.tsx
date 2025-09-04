@@ -40,7 +40,7 @@ describe('parsePlans', () => {
             {
                 id: '2',
                 planType: PlanType.PLAN_TYPE_TWELVE_WEEK_MARATHON,
-                price: '$200',
+                price: '$200 paid once',
                 duration: '12 weeks',
                 description: '12-week plan description',
                 keyFeatures: '12-week plan key features',
@@ -103,7 +103,7 @@ describe('formatShortPriceString', () => {
     })
 
     test('Formats one time pricing', () => {
-        expect(formatShortPriceString('100.00', PricingStrategy.PRICING_STRATEGY_ONE_TIME)).toBe('$100');
+        expect(formatShortPriceString('100.00', PricingStrategy.PRICING_STRATEGY_ONE_TIME)).toBe('$100 paid once');
     })
 });
 

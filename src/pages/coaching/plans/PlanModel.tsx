@@ -36,8 +36,13 @@ const toPricingStrategy = (pricingStrategy: string): PricingStrategy => {
 }
 
 const formatShortPriceString = (price: string, pricingStrategy: PricingStrategy): string => {
-    const shortPriceString = '$' + Math.trunc(parseFloat(price))
-    return pricingStrategy == PricingStrategy.PRICING_STRATEGY_ONE_TIME ? shortPriceString : shortPriceString + '/month'
+    const shortPriceString = '$' + Math.trunc(parseFloat(price));
+    if (pricingStrategy == PricingStrategy.PRICING_STRATEGY_ONE_TIME) {
+        return shortPriceString + ' paid once';
+    } else if (pricingStrategy == PricingStrategy.PRICING_STRATEGY_MONTHLY) {
+        return shortPriceString + '/month';
+    }
+    return shortPriceString;
 }
 
 const formatDuration = (pricingStrategy: PricingStrategy, planType: PlanType): string => {
