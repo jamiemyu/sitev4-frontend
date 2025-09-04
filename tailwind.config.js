@@ -10,9 +10,16 @@ export default {
       'blue': '#488286',
       'green': '#A7E8BD',
       'purple': {
-        'light': '#DBCBD8',
-        'dark': '#3A2C32',
+        100: '#D5C3D2',
+        200: '#DBCBD8',
+        300: '#B493AE',
+        500: '#60435B',
       },
+      'raisin': {
+        'light': '#D5C3D2',
+        'medium': '#513E45',
+        'dark': '#3A2C32',
+      }
     },
   },
   plugins: [],

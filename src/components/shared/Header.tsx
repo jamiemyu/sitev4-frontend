@@ -13,7 +13,7 @@ const Header: React.FC = () => {
     return (
         <header style={{ backgroundColor: 'white' }}>
             <div className="header">
-                <h2 className="title">{title}</h2>
+                <h2 className="title text-raisin-medium">{title}</h2>
                 <NavigationMenu currentPageTitle={title} />
             </div>
         </header >

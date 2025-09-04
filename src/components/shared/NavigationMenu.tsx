@@ -26,12 +26,12 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
 
     const renderMenuButton = () => {
         return (
-            <button onClick={toggleMenu} className=" button" aria-label="Toggle menu">
+            <button onClick={toggleMenu} className={`button hover:bg-raisin-dark/10 hover:border-raisin-light/60 ring-purple-100 ${isMenuOpen ? 'bg-purple-300/20' : 'bg-raisin-light/20'}`} aria-label="Toggle menu">
                 <div className="menu">
                     {isMenuOpen ? (
-                        <X className="button-icon" />
+                        <X className="text-purple-100/80" />
                     ) : (
-                        <Menu className="button-icon" />
+                        <Menu className="text-raisin-medium" />
                     )}
                 </div>
             </button>
@@ -68,7 +68,7 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
                                 <button
                                     key={item.name}
                                     onClick={() => handleNavigation(item.name)}
-                                    className={`button w-full flex items-center space-x-4 px-4 py-4 rounded-xl transition-all duration-300 hover:bg-white/10 group ${currentPageTitle === item.name ? 'bg-white/20 shadow-lg' : ''
+                                    className={`w-full flex items-center space-x-4 px-4 py-4 rounded-xl transition-all duration-300 hover:bg-purple-200/10 group hover:border-purple-100/60 ${currentPageTitle === item.name ? 'bg-purple-200/30 shadow-lg' : 'bg-purple-300/20 shadow-lg'
                                         }`}
                                     style={{
                                         animationDelay: `${index * 50}ms`
@@ -79,7 +79,7 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
                                         {item.name}
                                     </span>
                                     {currentPageTitle === item.name && (
-                                        <div className="ml-auto w-2 h-2 bg-purple-light rounded-full"></div>
+                                        <div className="ml-auto w-2 h-2 bg-purple-100 rounded-full"></div>
                                     )}
                                 </button>
                             );
