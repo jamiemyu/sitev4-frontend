@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigation } from '../../hooks/useNavigation';
 
 import './Footer.css';
 
@@ -12,7 +13,9 @@ const renderInstagramSvg = () => (
 );
 
 const Footer: React.FC = () => {
-    return (
+    const { getCurrentPathName }  = useNavigation();
+
+    return getCurrentPathName().startsWith("/coaching") ? (
         <div>
             <footer className="footer">
                 <div className="link-button-row">
@@ -22,10 +25,10 @@ const Footer: React.FC = () => {
                         </div>
                     </a>
                 </div>
-                <p className="footer-content text-raisin-medium">2025 Run with Jamie</p>
+                <p className="footer-content text-raisin-medium">2025 • Built by Jamie Yu</p>
             </footer>
         </div>
-    );
+    ) : null;
 };
 
 export default Footer;

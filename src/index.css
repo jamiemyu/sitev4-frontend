@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+@theme {
+  --color-primary: #3A2C32;
+  --color-secondary: #513E45;
+}
+
 :root {
   font-family: Lexend, "Noto Sans", sans-serif;
   line-height: 1.5;
@@ -27,13 +32,13 @@ body {
 }
 
 h1 {
-  color: var(--color-raisin-dark);
+  color: var(--color-primary);
   font-size: 3.2em;
   line-height: 1.1;
 }
 
 p {
-  color: var(--color-raisin-medium);
+  color: var(--color-secondary);
 }
 
 button {

@@ -1,31 +1,39 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { useNavigation } from '../../hooks/useNavigation';
+import { ChevronRight, Mail, Medal, ScrollText } from 'lucide-react';
 
 const Home: React.FC = () => {
+  const [, setCurrentPageTitle] = useState('Jamie Yu');
+  const { navigateToPage } = useNavigation();
+
+  const handleNavigation = (pageName: string) => {
+    setCurrentPageTitle(pageName);
+    navigateToPage(pageName);
+  };
+
+  const homeItems = [
+    { name: 'Resume', icon: ScrollText, color: 'text-burnt-orange' },
+    { name: 'Coaching', icon: Medal, color: 'text-green' },
+    { name: 'Contact', icon: Mail, color: 'text-blue' },
+  ];
+
   return (
     <div className="home-page">
-      <h1>Welcome to Home Page</h1>
       <div className="space-y-4 p-8">
-        <a className="flex items-center justify-between bg-white shadow-md rounded-lg p-5 border border-purple-100 hover:bg-purple-100 transition-colors duration-200 ease-in-out" href="#">
-          <div className="flex items-center gap-4">
-            <span className="material-symbols-outlined text-[var(--primary-color)]">description</span>
-            <p className="text-lg font-medium text-[var(--text-primary)]">Resume</p>
-          </div>
-          <span className="material-symbols-outlined text-[var(--text-secondary)]">arrow_forward_ios</span>
-        </a>
-        <a className="flex items-center justify-between bg-white shadow-md rounded-lg p-5 border border-purple-100 hover:bg-purple-100 transition-colors duration-200 ease-in-out" href="#">
-          <div className="flex items-center gap-4">
-            <span className="material-symbols-outlined text-[var(--primary-color)]">school</span>
-            <p className="text-lg font-medium text-[var(--text-primary)]">Coaching Site</p>
-          </div>
-          <span className="material-symbols-outlined text-[var(--text-secondary)]">arrow_forward_ios</span>
-        </a>
-        <a className="flex items-center justify-between bg-white shadow-md rounded-lg p-5 border border-purple-200 hover:bg-purple-100 transition-colors duration-200 ease-in-out" href="#">
-          <div className="flex items-center gap-4">
-            <span className="material-symbols-outlined text-[var(--primary-color)]">mail</span>
-            <p className="text-lg font-medium text-[var(--text-primary)]">Contact</p>
-          </div>
-          <span className="material-symbols-outlined text-[var(--text-secondary)]">arrow_forward_ios</span>
-        </a>
+        {homeItems.map((item) => {
+          const IconComponent = item.icon;
+          return (
+            <button key={item.name}
+              onClick={() => handleNavigation(item.name)}
+              className="flex items-center justify-between w-full bg-white shadow-md rounded-lg p-5 border border-raisin-light hover:bg-raisin-light transition-colors duration-200 ease-in-out">
+              <div className="flex items-center gap-4">
+                <IconComponent className={`w-5 h-5 ${item.color} group-hover:scale-110 transition-transform duration-200`} />
+                <p className="text-lg font-medium text-[var(--color-primary)]">{item.name}</p>
+              </div>
+              <ChevronRight className="text-[var(--color-primary)]"/>
+            </button>
+          );
+        })}
       </div>
     </div>
   );

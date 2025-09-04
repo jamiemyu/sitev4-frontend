@@ -5,6 +5,10 @@ export const useNavigation = () => {
     const navigate = useNavigate();
     const location = useLocation();
 
+    const getCurrentPathName = (): string => {
+        return location.pathname;
+    }
+
     const getPathFromPageName = (pageName: string): string => {
         if (pageName == PageName.PAGE_NAME_PLAN_OPTIONS) {
             return PathName.PATH_NAME_PLAN_OPTIONS;
@@ -37,6 +41,7 @@ export const useNavigation = () => {
     }
 
     return {
+        getCurrentPathName,
         getPageNameFromPath,
         getPathFromPageName,
         isCurrentPath,

@@ -736,14 +736,14 @@ video {
   border-color: rgb(213 195 210 / var(--tw-border-opacity, 1));
 }
 
-.border-purple-200 {
-  --tw-border-opacity: 1;
-  border-color: rgb(219 203 216 / var(--tw-border-opacity, 1));
-}
-
 .border-raisin-light {
   --tw-border-opacity: 1;
   border-color: rgb(213 195 210 / var(--tw-border-opacity, 1));
+}
+
+.border-raisin-medium {
+  --tw-border-opacity: 1;
+  border-color: rgb(81 62 69 / var(--tw-border-opacity, 1));
 }
 
 .bg-purple-100 {
@@ -827,16 +827,8 @@ video {
   font-weight: 500;
 }
 
-.text-\[var\(--primary-color\)\] {
-  color: var(--primary-color);
-}
-
-.text-\[var\(--text-primary\)\] {
-  color: var(--text-primary);
-}
-
-.text-\[var\(--text-secondary\)\] {
-  color: var(--text-secondary);
+.text-\[var\(--color-raisin-dark\)\] {
+  color: var(--color-raisin-dark);
 }
 
 .text-blue {
@@ -866,6 +858,10 @@ video {
 .text-purple-100 {
   --tw-text-opacity: 1;
   color: rgb(213 195 210 / var(--tw-text-opacity, 1));
+}
+
+.text-\[var\(--color-primary\)\] {
+  color: var(--color-primary);
 }
 
 .underline {
@@ -963,6 +959,12 @@ video {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+@theme {
+  --color-primary: #3A2C32;
+
+  --color-secondary: #513E45;
+}
+
 :root {
   font-family: Lexend, "Noto Sans", sans-serif;
   line-height: 1.5;
@@ -988,13 +990,13 @@ body {
 }
 
 h1 {
-  color: var(--color-raisin-dark);
+  color: var(--color-primary);
   font-size: 3.2em;
   line-height: 1.1;
 }
 
 p {
-  color: var(--color-raisin-medium);
+  color: var(--color-secondary);
 }
 
 button {
@@ -1044,6 +1046,11 @@ button:focus-visible {
 
 .hover\:bg-raisin-dark\/10:hover {
   background-color: rgb(58 44 50 / 0.1);
+}
+
+.hover\:bg-raisin-light:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(213 195 210 / var(--tw-bg-opacity, 1));
 }
 
 .group:hover .group-hover\:translate-x-1 {
