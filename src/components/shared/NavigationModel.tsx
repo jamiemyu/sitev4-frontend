@@ -13,7 +13,10 @@ enum PathName {
     PATH_NAME_PLAN_OPTIONS = "/coaching/plans",
 }
 
+const COACHING_PREFIX = "/coaching";
+
 export {
+    COACHING_PREFIX,
     PageName,
     PathName,
 }

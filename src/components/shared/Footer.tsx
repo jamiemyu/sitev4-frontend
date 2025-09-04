@@ -1,5 +1,6 @@
 import React from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
+import { COACHING_PREFIX } from './NavigationModel';
 
 import './Footer.css';
 
@@ -15,7 +16,7 @@ const renderInstagramSvg = () => (
 const Footer: React.FC = () => {
     const { getCurrentPathName }  = useNavigation();
 
-    return getCurrentPathName().startsWith("/coaching") ? (
+    return getCurrentPathName().startsWith(COACHING_PREFIX) ? (
         <div>
             <footer className="footer">
                 <div className="link-button-row">

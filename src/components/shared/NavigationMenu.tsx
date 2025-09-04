@@ -1,13 +1,12 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
-import { Home, Mail, NotebookPen, Menu, X } from 'lucide-react';
+import { BookUser, Mail, NotebookPen, Menu, X } from 'lucide-react';
 
 import './NavigationMenu.css';
 
 interface NavigationMenuProps {
     currentPageTitle: string;
 }
-
 
 const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -39,7 +38,7 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
     }
 
     const menuItems = [
-        { name: 'About', icon: Home, color: 'text-burnt-orange' },
+        { name: 'About', icon: BookUser, color: 'text-burnt-orange' },
         { name: 'Plan Options', icon: NotebookPen, color: 'text-green' },
         { name: 'Contact', icon: Mail, color: 'text-blue' },
     ];
