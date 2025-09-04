@@ -23,7 +23,7 @@
     width: 100%;
     min-height: 218px;
     display: flex;
-    background-image: url("../../assets/plans_hero.jpg")
+    background-image: url("../../../assets/plans_hero.jpg")
 }
 
 /** Paragraph-styled text for a plan. **/

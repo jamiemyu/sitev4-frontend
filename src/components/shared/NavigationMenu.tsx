@@ -35,9 +35,9 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
     }
 
     const menuItems = [
-        { name: 'About', icon: Home, color: '#E4DCDF' },
-        { name: 'Plan Options', icon: NotebookPen, color: '#E4DCDF' },
-        { name: 'Contact', icon: Mail, color: '#E4DCDF' },
+        { name: 'About', icon: Home, color: 'text-burnt-orange' },
+        { name: 'Plan Options', icon: NotebookPen, color: 'text-green-500' },
+        { name: 'Contact', icon: Mail, color: 'text-purple-light' },
     ];
 
     return (
@@ -64,7 +64,7 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
                                 <button
                                     key={item.name}
                                     onClick={() => handleNavigation(item.name)}
-                                    className={`w-full flex items-center space-x-4 px-4 py-4 rounded-xl transition-all duration-300 hover:bg-white/10 group ${currentPageTitle === item.name ? 'bg-white/20 shadow-lg' : ''
+                                    className={`button w-full flex items-center space-x-4 px-4 py-4 rounded-xl transition-all duration-300 hover:bg-white/10 group ${currentPageTitle === item.name ? 'bg-white/20 shadow-lg' : ''
                                         }`}
                                     style={{
                                         animationDelay: `${index * 50}ms`
