@@ -17,12 +17,12 @@ const Footer: React.FC = () => {
             <footer className="footer">
                 <div className="link-button-row">
                     <a href={INSTAGRAM_URL} target="_blank">
-                        <div className="footer-content" data-icon="InstagramLogo" data-size="24px" data-weight="regular">
+                        <div className="footer-content text-raisin-medium" data-icon="InstagramLogo" data-size="24px" data-weight="regular">
                             {renderInstagramSvg()}
                         </div>
                     </a>
                 </div>
-                <p className="footer-content">2025 Run with Jamie</p>
+                <p className="footer-content text-raisin-medium">2025 Run with Jamie</p>
             </footer>
         </div>
     );
