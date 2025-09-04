@@ -1,21 +1,14 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
+import { useNavigation } from '../../hooks/useNavigation'
 import NavigationMenu from './NavigationMenu';
 
 import './Header.css';
 
 const Header: React.FC = () => {
     const location = useLocation();
-
-    let title = 'Jamie Yu'
-    if (location.pathname === '/coaching/plans') {
-        title = 'Plan Options';
-    } else if (location.pathname === '/coaching/contact') {
-        title = 'Contact';
-    } else if (location.pathname === '/coaching/about') {
-        title = 'About';
-    }
-
+    const { getPageNameFromPath } = useNavigation();
+    const title = getPageNameFromPath(location.pathname);
 
     return (
         <header style={{ backgroundColor: 'white' }}>

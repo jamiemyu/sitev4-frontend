@@ -8,6 +8,8 @@ const config: Config = {
   transform: {
     '^.+\\.(ts|tsx)?$': 'ts-jest',
   },
+  testEnvironment: "jsdom",
+  setupFiles: ['./test/setupFiles.ts'],
 };
 
 export default config;

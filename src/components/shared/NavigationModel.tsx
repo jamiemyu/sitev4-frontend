@@ -1,0 +1,19 @@
+
+enum PageName {
+    PAGE_NAME_ABOUT = "About",
+    PAGE_NAME_CONTACT = "Contact",
+    PAGE_NAME_HOME = "Jamie Yu",
+    PAGE_NAME_PLAN_OPTIONS = "Plan Options",
+}
+
+enum PathName {
+    PATH_NAME_ABOUT = "/coaching",
+    PATH_NAME_CONTACT = "/coaching/contact",
+    PATH_NAME_HOME = "/",
+    PATH_NAME_PLAN_OPTIONS = "/coaching/plans",
+}
+
+export {
+    PageName,
+    PathName,
+}

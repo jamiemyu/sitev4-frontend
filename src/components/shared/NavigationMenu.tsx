@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigation } from '../../hooks/useNavigation';
 import { Home, Mail, NotebookPen, Menu, X } from 'lucide-react';
 
 import './NavigationMenu.css';
@@ -7,12 +8,15 @@ interface NavigationMenuProps {
     currentPageTitle: string;
 }
 
+
 const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [, setCurrentPageTitle] = useState('About');
+    const { navigateToPage }  = useNavigation();
 
     const handleNavigation = (pageName: string) => {
         setCurrentPageTitle(pageName);
+        navigateToPage(pageName);
         setIsMenuOpen(false); // Close menu after navigation
     };
 
@@ -36,8 +40,8 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
 
     const menuItems = [
         { name: 'About', icon: Home, color: 'text-burnt-orange' },
-        { name: 'Plan Options', icon: NotebookPen, color: 'text-green-500' },
-        { name: 'Contact', icon: Mail, color: 'text-purple-light' },
+        { name: 'Plan Options', icon: NotebookPen, color: 'text-green' },
+        { name: 'Contact', icon: Mail, color: 'text-blue' },
     ];
 
     return (
@@ -75,7 +79,7 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ currentPageTitle }) => 
                                         {item.name}
                                     </span>
                                     {currentPageTitle === item.name && (
-                                        <div className="ml-auto w-2 h-2 bg-blue-400 rounded-full"></div>
+                                        <div className="ml-auto w-2 h-2 bg-purple-light rounded-full"></div>
                                     )}
                                 </button>
                             );

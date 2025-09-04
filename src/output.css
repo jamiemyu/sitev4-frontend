@@ -632,6 +632,11 @@ video {
   border-radius: 0.75rem;
 }
 
+.bg-purple-light {
+  --tw-bg-opacity: 1;
+  background-color: rgb(219 203 216 / var(--tw-bg-opacity, 1));
+}
+
 .p-6 {
   padding: 1.5rem;
 }
@@ -667,6 +672,16 @@ video {
 .text-purple-light {
   --tw-text-opacity: 1;
   color: rgb(219 203 216 / var(--tw-text-opacity, 1));
+}
+
+.text-green {
+  --tw-text-opacity: 1;
+  color: rgb(167 232 189 / var(--tw-text-opacity, 1));
+}
+
+.text-blue {
+  --tw-text-opacity: 1;
+  color: rgb(72 130 134 / var(--tw-text-opacity, 1));
 }
 
 .shadow-lg {
