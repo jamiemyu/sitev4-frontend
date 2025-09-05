@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
-import { MainMenuItems } from '../../components/shared/NavigationModel';
+import { MainMenuItems, PageName } from '../../components/shared/NavigationModel';
 import { ChevronRight } from 'lucide-react';
 
 const Home: React.FC = () => {
@@ -16,7 +16,7 @@ const Home: React.FC = () => {
     <div className="home-page">
       <p>Hi! Welcome to my personal site.</p>
       <div className="space-y-4 p-8">
-        {MainMenuItems.map((item) => {
+        {MainMenuItems.filter((item) => item.pageName !== PageName.PAGE_NAME_HOME).map((item) => {
           const IconComponent = item.icon;
           return (
             <button key={item.name}
