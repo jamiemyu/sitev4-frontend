@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
 import { Undo2, Menu, X } from 'lucide-react';
-import { MenuItem, PageName } from './NavigationModel';
+import { COACHING_PREFIX, MenuItem, PageName } from './NavigationModel';
 
 import './NavigationMenu.css';
 
@@ -13,7 +13,7 @@ interface NavigationMenuProps {
 const NavigationMenu: React.FC<NavigationMenuProps> = ({ menuItems, currentPageTitle }) => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [, setCurrentPageTitle] = useState('About');
-    const { navigateToPage } = useNavigation();
+    const { getCurrentPathName, navigateToPage } = useNavigation();
 
     const handleNavigation = (pageName: string) => {
         setCurrentPageTitle(pageName);
@@ -62,7 +62,7 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ menuItems, currentPageT
                             return (
                                 <button
                                     key={item.name}
-                                    onClick={() => handleNavigation(item.name)}
+                                    onClick={() => handleNavigation(item.pageName)}
                                     className={`w-full flex items-center space-x-4 px-4 py-4 rounded-xl transition-all duration-300 hover:bg-purple-200/10 group hover:border-purple-100/60 ${currentPageTitle === item.name ? 'bg-purple-200/30 shadow-lg' : 'bg-purple-300/20 shadow-lg'
                                         }`}
                                     style={{
@@ -80,11 +80,12 @@ const NavigationMenu: React.FC<NavigationMenuProps> = ({ menuItems, currentPageT
                             );
                         })}
                         {/* Return to home */}
+                        {getCurrentPathName().startsWith(COACHING_PREFIX) ? 
                         <button className="w-full flex items-center space-x-4 px-4 py-4 transition-all duration-300 text-purple-100/60 hover:text-purple-100"
                             onClick={() => handleNavigation(PageName.PAGE_NAME_HOME)}>
                             <Undo2 />
                             <h2>Return to Jamie's main site</h2>
-                        </button>
+                        </button> : null}
                     </nav>
 
                 </div>
