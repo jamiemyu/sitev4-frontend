@@ -867,6 +867,10 @@ video {
   color: rgb(213 195 210 / var(--tw-text-opacity, 1));
 }
 
+.text-\[var\(--color-link\)\] {
+  color: var(--color-link);
+}
+
 .underline {
   text-decoration-line: underline;
 }

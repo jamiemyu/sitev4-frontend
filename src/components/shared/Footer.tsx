@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
                         </div>
                     </a>
                 </div>
-                <p className="footer-content text-raisin-medium">2025 • Built by Jamie Yu</p>
+                <p className="footer-content text-raisin-medium">2025 • Built by Jamie Yu • <a className="text-[var(--color-link)]" href="/">jamieyu.contact</a></p>
             </footer>
         </div>
     ) : null;
