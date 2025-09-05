@@ -1,3 +1,4 @@
+import { BookUser, LucideIcon, Mail, Medal, NotebookPen, ScrollText } from 'lucide-react';
 
 enum PageName {
     PAGE_NAME_ABOUT = "About",
@@ -15,10 +16,62 @@ enum PathName {
     PATH_NAME_RESUME = "/resume",
 }
 
+export interface MenuItem {
+    name: string;
+    pageName: PageName;
+    icon: LucideIcon;
+    color: string;
+}
+
+const CoachingMenuItems: MenuItem[] = [
+    {
+        name: 'About',
+        pageName: PageName.PAGE_NAME_ABOUT,
+        icon: BookUser,
+        color: 'text-burnt-orange',
+    },
+    {
+        name: 'Plan Options',
+        pageName: PageName.PAGE_NAME_PLAN_OPTIONS,
+        icon: NotebookPen,
+        color: 'text-green',
+    },
+    {
+        name: 'Contact',
+        pageName: PageName.PAGE_NAME_CONTACT,
+        icon: Mail,
+        color: 'text-blue'
+    },
+];
+
+const MainMenuItems: MenuItem[] = [
+    {
+        name: 'Jamie Yu',
+        pageName: PageName.PAGE_NAME_HOME,
+        icon: BookUser,
+        color: 'text-burnt-orange',
+    },
+    {
+        name: 'Resume',
+        pageName: PageName.PAGE_NAME_RESUME,
+        icon: ScrollText,
+        color: 'text-green'
+    },
+    {
+        name: 'Coaching',
+        pageName: PageName.PAGE_NAME_ABOUT,
+        icon: Medal,
+        color: 'text-blue'
+    },
+    // TODO - Implement contact form.
+];
+
 const COACHING_PREFIX = "/coaching";
 
 export {
     COACHING_PREFIX,
+    CoachingMenuItems,
+    MainMenuItems,
     PageName,
     PathName,
 }

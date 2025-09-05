@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
-import { PageName } from '../../components/shared/NavigationModel';
-import { ChevronRight, Mail, Medal, ScrollText } from 'lucide-react';
+import { MainMenuItems } from '../../components/shared/NavigationModel';
+import { ChevronRight } from 'lucide-react';
 
 const Home: React.FC = () => {
   const [, setCurrentPageTitle] = useState('Jamie Yu');
@@ -12,18 +12,11 @@ const Home: React.FC = () => {
     navigateToPage(pageName);
   };
 
-  const homeItems = [
-    { name: 'Resume', pageName: PageName.PAGE_NAME_RESUME, icon: ScrollText, color: 'text-burnt-orange' },
-    { name: 'Coaching', pageName: PageName.PAGE_NAME_ABOUT, icon: Medal, color: 'text-green' },
-    // TODO - Implement contact form.
-    // { name: 'Contact', icon: Mail, color: 'text-blue' },
-  ];
-
   return (
     <div className="home-page">
       <p>Hi! Welcome to my personal site.</p>
       <div className="space-y-4 p-8">
-        {homeItems.map((item) => {
+        {MainMenuItems.map((item) => {
           const IconComponent = item.icon;
           return (
             <button key={item.name}
