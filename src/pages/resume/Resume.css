@@ -1,16 +1,18 @@
 .markdown h1 {
+    color: var(--color-accent);
     font-size: 2em;
     padding: 1rem;
 }
 
 .markdown h2 {
+    color: var(--color-highlight);
     padding: 0.5rem;
     font-size: 1.5em;
-    text-align: left;
 }
 
 .markdown h3 {
-    padding: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 0.8rem;
 }
 
 .markdown hr {
@@ -18,12 +20,22 @@
 }
 
 .markdown ul {
+    font-size: 1em;
     list-style-type: disc;
     text-align: left;
     padding: 1rem;
 }
 
 .markdown p {
+    font-size: 1em;
     padding: 1rem;
     text-align: left;
+}
+
+.markdown li {
+    font-size: 1em;
+}
+
+.markdown a {
+    color: var(--color-link);
 }

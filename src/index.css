@@ -5,6 +5,9 @@
 @theme {
   --color-primary: #3A2C32;
   --color-secondary: #513E45;
+  --color-accent: #B493AE;
+  --color-highlight: #DD7230;
+  --color-link: #488286;
 }
 
 :root {
