@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigation } from '../../hooks/useNavigation';
-import { BookUser, Undo2, Mail, Menu, NotebookPen, X } from 'lucide-react';
+import { Undo2, Menu, X } from 'lucide-react';
 import { MenuItem, PageName } from './NavigationModel';
 
 import './NavigationMenu.css';
