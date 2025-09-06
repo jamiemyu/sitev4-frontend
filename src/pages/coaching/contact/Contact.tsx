@@ -1,11 +1,14 @@
 import React from 'react';
-import UnderConstruction from '../../../components/shared/UnderConstruction';
+import { InlineWidget } from "react-calendly";
 
 const Contact: React.FC = () => {
   return (
-    <div>
-      <UnderConstruction />
-    </div>
+    <InlineWidget url="https://calendly.com/jamieminyu/30min"
+      styles={{ height: '900px' }}
+      pageSettings={{
+        hideEventTypeDetails: false,
+        hideLandingPageDetails: false,
+      }} />
   );
 };
 
