@@ -586,10 +586,6 @@ video {
   display: block;
 }
 
-.inline {
-  display: inline;
-}
-
 .flex {
   display: flex;
 }
@@ -628,14 +624,6 @@ video {
 
 .w-full {
   width: 100%;
-}
-
-.w-0\.5 {
-  width: 0.125rem;
-}
-
-.w-0 {
-  width: 0px;
 }
 
 .border-collapse {
@@ -701,10 +689,6 @@ video {
 
 .gap-4 {
   gap: 1rem;
-}
-
-.gap-2 {
-  gap: 0.5rem;
 }
 
 .space-x-1 > :not([hidden]) ~ :not([hidden]) {
@@ -814,10 +798,6 @@ video {
   padding: 2rem;
 }
 
-.p-2 {
-  padding: 0.5rem;
-}
-
 .px-4 {
   padding-left: 1rem;
   padding-right: 1rem;
@@ -885,10 +865,6 @@ video {
 .text-purple-100 {
   --tw-text-opacity: 1;
   color: rgb(213 195 210 / var(--tw-text-opacity, 1));
-}
-
-.text-\[var\(--color-link\)\] {
-  color: var(--color-link);
 }
 
 .underline {
@@ -1010,6 +986,7 @@ video {
 }
 
 a {
+  color: var(--color-link);
   font-weight: 500;
   text-decoration: inherit;
 }
