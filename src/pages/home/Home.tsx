@@ -16,8 +16,8 @@ const Home: React.FC = () => {
     <div className="home-page">
       { /** About me */}
       <div className="px-10">
-        <h1>Jamie Yu</h1>
-        <h3 className="p-2">Engineer & Coach</h3>
+        <h1 className="text-5xl font-bold">Jamie Yu</h1>
+        <h3 className="text-xl font-medium p-2">Engineer & Coach</h3>
         <p className="p-2">
           I'm a problem-solver who cares deeply about connecting with people and helping them reach their goals. At work, you'll find me collaborating with teams, trying out new technologies, and shipping code. In my free time, I'm developing my run coaching business.
         </p>
