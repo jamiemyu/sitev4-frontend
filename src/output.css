@@ -709,6 +709,14 @@ video {
   background-color: rgb(213 195 210 / 0.2);
 }
 
+.bg-\[var\(--color-background\)\] {
+  background-color: var(--color-background);
+}
+
+.bg-\[var\(--color-primary\)\] {
+  background-color: var(--color-primary);
+}
+
 .p-2 {
   padding: 0.5rem;
 }
@@ -884,6 +892,8 @@ video {
   --color-highlight: #DD7230;
 
   --color-link: #488286;
+
+  --color-background: rgb(249 250 251 / var(--tw-bg-opacity, 1));
 }
 
 :root {

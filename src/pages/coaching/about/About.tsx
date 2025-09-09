@@ -3,7 +3,7 @@ import UnderConstruction from '../../../components/shared/UnderConstruction';
 
 const About: React.FC = () => {
   return (
-    <div>
+    <div className="bg-[var(--color-background)]">
       <UnderConstruction />
     </div>
   );
