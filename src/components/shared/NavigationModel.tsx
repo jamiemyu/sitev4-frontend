@@ -3,7 +3,7 @@ import { BookUser, LucideIcon, Mail, Medal, NotebookPen, ScrollText } from 'luci
 enum PageName {
     PAGE_NAME_ABOUT = "About",
     PAGE_NAME_CONTACT = "Contact",
-    PAGE_NAME_HOME = "Jamie Yu",
+    PAGE_NAME_HOME = "",
     PAGE_NAME_PLAN_OPTIONS = "Plan Options",
     PAGE_NAME_RESUME = "Resume"
 }

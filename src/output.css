@@ -578,6 +578,10 @@ video {
   z-index: 30;
 }
 
+.m-12 {
+  margin: 3rem;
+}
+
 .ml-auto {
   margin-left: auto;
 }
@@ -798,6 +802,10 @@ video {
   padding: 2rem;
 }
 
+.p-2 {
+  padding: 0.5rem;
+}
+
 .px-4 {
   padding-left: 1rem;
   padding-right: 1rem;
@@ -811,6 +819,16 @@ video {
 .py-4 {
   padding-top: 1rem;
   padding-bottom: 1rem;
+}
+
+.px-10 {
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+.px-20 {
+  padding-left: 5rem;
+  padding-right: 5rem;
 }
 
 .pt-20 {
@@ -1002,7 +1020,13 @@ body {
 h1 {
   color: var(--color-primary);
   font-size: 3.2em;
-  line-height: 1.1;
+  font-weight: 700;
+}
+
+h3 {
+  color: var(--color-accent);
+  font-size: 1.25em;
+  font-weight: 500;
 }
 
 p {

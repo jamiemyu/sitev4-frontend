@@ -14,7 +14,15 @@ const Home: React.FC = () => {
 
   return (
     <div className="home-page">
-      <p>Hi! Welcome to my personal site.</p>
+      { /** About me */}
+      <div className="px-10">
+        <h1>Jamie Yu</h1>
+        <h3 className="p-2">Engineer & Coach</h3>
+        <p className="p-2">
+          I'm a problem-solver who cares deeply about connecting with people and helping them reach their goals. At work, you'll find me collaborating with teams, trying out new technologies, and shipping code. In my free time, I'm developing my run coaching business.
+        </p>
+      </div>
+      { /** Page links */}
       <div className="space-y-4 p-8">
         {MainMenuItems.filter((item) => item.pageName !== PageName.PAGE_NAME_HOME).map((item) => {
           const IconComponent = item.icon;

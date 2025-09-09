@@ -51,7 +51,7 @@ const Footer: React.FC = () => {
                         </div>
                     }
                 </div>
-                <p className="footer-content text-raisin-medium">2025 • Built by Jamie Yu • <a href="/">jamieyu.contact</a></p>
+                <p className="footer-content text-raisin-medium">© 2025 Jamie Yu • <a href="/">jamieyu.contact</a></p>
             </footer>
         </div>
     );
