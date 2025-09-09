@@ -1,4 +1,4 @@
-import { BookUser, LucideIcon, Mail, Medal, NotebookPen, ScrollText } from 'lucide-react';
+import { BookUser, LucideIcon, CalendarPlus, Medal, NotebookPen, ScrollText } from 'lucide-react';
 
 enum PageName {
     PAGE_NAME_ABOUT = "About",
@@ -39,7 +39,7 @@ const CoachingMenuItems: MenuItem[] = [
     {
         name: 'Contact',
         pageName: PageName.PAGE_NAME_CONTACT,
-        icon: Mail,
+        icon: CalendarPlus,
         color: 'text-blue'
     },
 ];
