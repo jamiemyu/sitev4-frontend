@@ -5,7 +5,8 @@ enum PageName {
     PAGE_NAME_CONTACT = "Contact",
     PAGE_NAME_HOME = "",
     PAGE_NAME_PLAN_OPTIONS = "Plan Options",
-    PAGE_NAME_RESUME = "Resume"
+    PAGE_NAME_RESUME = "Resume",
+    PAGE_NAME_TESTIMONIALS = "Testimonials",
 }
 
 enum PathName {
@@ -14,6 +15,7 @@ enum PathName {
     PATH_NAME_HOME = "/",
     PATH_NAME_PLAN_OPTIONS = "/coaching/plans",
     PATH_NAME_RESUME = "/resume",
+    PATH_NAME_TESTIMONIALS = "/coaching/testimonials",
 }
 
 export interface MenuItem {
@@ -36,6 +38,8 @@ const CoachingMenuItems: MenuItem[] = [
         icon: NotebookPen,
         color: 'text-green',
     },
+    // TODO: Re-add Testimonials to the menu once real data is in place.
+    // { name: 'Testimonials', pageName: PageName.PAGE_NAME_TESTIMONIALS, icon: Medal, color: 'text-burnt-orange' },
     {
         name: 'Contact',
         pageName: PageName.PAGE_NAME_CONTACT,

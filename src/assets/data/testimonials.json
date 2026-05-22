@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "plan_type": "PLAN_PERSONALIZED_COACHING",
+    "star_rating": 5,
+    "review_text": "Jamie provides structured training plans which are awesome to follow.",
+    "client_name": "Josh W."
+  },
+  {
+    "id": "2",
+    "plan_type": "PLAN_PERSONALIZED_COACHING",
+    "star_rating": 5,
+    "review_text": "Jamie is helping me run my first marathon!",
+    "client_name": "Aaron C."
+  }
+]

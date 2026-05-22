@@ -1,0 +1,96 @@
+.testimonials-page {
+    background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1));
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 2rem;
+}
+
+@media (max-width: 640px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.testimonial-card {
+    background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+    border: 1px solid rgb(213 222 226 / var(--tw-border-opacity, 1));
+    border-radius: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.25rem;
+    --tw-bg-opacity: 1;
+    --tw-border-opacity: 1;
+}
+
+.testimonial-stars {
+    color: rgb(186 117 23 / var(--tw-text-opacity, 1));
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+    --tw-text-opacity: 1;
+}
+
+.testimonial-quote {
+    color: rgb(17 22 24 / var(--tw-text-opacity, 1));
+    font-size: 0.9375rem;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    --tw-text-opacity: 1;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.testimonial-avatar {
+    align-items: center;
+    background-color: rgb(206 203 246 / var(--tw-bg-opacity, 1));
+    border-radius: 9999px;
+    color: rgb(60 52 137 / var(--tw-text-opacity, 1));
+    display: flex;
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    height: 2.25rem;
+    justify-content: center;
+    width: 2.25rem;
+    --tw-bg-opacity: 1;
+    --tw-text-opacity: 1;
+}
+
+.testimonial-name {
+    color: rgb(17 22 24 / var(--tw-text-opacity, 1));
+    font-size: 0.8125rem;
+    font-weight: 500;
+    margin: 0;
+    --tw-text-opacity: 1;
+}
+
+.testimonial-plan-badge {
+    background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1));
+    border: 0.5px solid rgb(213 222 226 / var(--tw-border-opacity, 1));
+    border-radius: 0.25rem;
+    color: rgb(93 123 137 / var(--tw-text-opacity, 1));
+    display: inline-block;
+    font-size: 0.6875rem;
+    margin-top: 0.125rem;
+    padding: 0.125rem 0.5rem;
+    --tw-bg-opacity: 1;
+    --tw-border-opacity: 1;
+    --tw-text-opacity: 1;
+}

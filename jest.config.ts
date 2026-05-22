@@ -10,6 +10,9 @@ const config: Config = {
   },
   testEnvironment: "jsdom",
   setupFiles: ['./test/setupFiles.ts'],
+  moduleNameMapper: {
+    '\\.(css|less|scss|sass)$': '<rootDir>/test/styleMock.ts',
+  },
 };
 
 export default config;
