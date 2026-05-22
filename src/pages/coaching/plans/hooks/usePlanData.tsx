@@ -1,58 +1,13 @@
-import { useState, useEffect, useMemo } from 'react';
-import { parsePlans, Plan } from '../PlanModel.tsx';
-
-const COACHING_BACKEND_PLANS_API = 'https://sitev4.vercel.app/api/plans/'
-
+import { useMemo } from 'react';
+import { parsePlans, Plan, ApiPlan } from '../PlanModel.tsx';
+import rawPlansData from '../../../../assets/data/plans.json';
 
 interface UsePlanDataReturn {
   plans: Plan[];
-  loading: boolean;
-  error: string | null;
-  refetch: () => Promise<void>;
-}
-
-async function fetchDataWithAcceptHeader(url: string) {
-  const response = await fetch(url);
-
-  if (!response.ok) {
-    throw new Error(`HTTP error! status: ${response.status}`);
-  }
-
-  return response;
 }
 
 export const usePlanData = (): UsePlanDataReturn => {
-  const [rawPlans, setPlans] = useState<any[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const plans = useMemo(() => parsePlans(rawPlansData as ApiPlan[]), []);
 
-  const fetchData = async () => {
-    try {
-      setLoading(true);
-      setError(null);
-
-      const response = await fetchDataWithAcceptHeader(COACHING_BACKEND_PLANS_API);
-      const jsonData = await response.json();
-
-      setPlans(jsonData);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Failed to fetch data');
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  useEffect(() => {
-    fetchData();
-  }, []);
-
-  // Memoized computed values
-  const plans = useMemo(() => parsePlans(rawPlans), [rawPlans]);
-
-  return {
-    plans,
-    loading,
-    error,
-    refetch: fetchData
-  };
+  return { plans };
 };

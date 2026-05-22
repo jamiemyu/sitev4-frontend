@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "plan_type": "PLAN_PERSONALIZED_COACHING",
+    "price": "150.00",
+    "price_currency": "USD",
+    "pricing_strategy": "PRICING_STRATEGY_MONTHLY",
+    "description": "Personalized coaching tailored to your running goals.",
+    "key_features": "Initial consultation & \"get-to-know-you\" as a runner, weekly programming geared towards short- and long-term goals, and regular check-ins (email/video calls)"
+  },
+  {
+    "id": "2",
+    "plan_type": "PLAN_TWELVE_WEEK_MARATHON",
+    "price": "200.00",
+    "price_currency": "USD",
+    "pricing_strategy": "PRICING_STRATEGY_ONE_TIME",
+    "description": "A training program meant to prepare you for hitting your race goals, whether it be completing your first marathon or hitting your next PR.",
+    "key_features": "Extensive 12-week programming to build volume and intensity needed to complete a marathon. Information is also provided for how to perform dynamic workouts, drills, strides and workouts.\n\n3 Options: Beginner, Intermediate, Advanced"
+  },
+  {
+    "id": "3",
+    "plan_type": "PLAN_STRENGTH_COACHING",
+    "price": "100.00",
+    "price_currency": "USD",
+    "pricing_strategy": "PRICING_STRATEGY_MONTHLY",
+    "description": "Intentional weight lifting to build the power and stability demands of running.",
+    "key_features": "2-3 weekly lifts meant to compliment your endurance training program."
+  }
+]

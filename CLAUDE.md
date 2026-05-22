@@ -1,0 +1,1 @@
+This folder contains the frontend application code for a personal site, located at jamieyu.contact. The code is written with TypeScript, React, and Tailwind.

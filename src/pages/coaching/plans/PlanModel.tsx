@@ -49,7 +49,7 @@ const formatDuration = (pricingStrategy: PricingStrategy, planType: PlanType): s
     if (pricingStrategy == PricingStrategy.PRICING_STRATEGY_MONTHLY) {
         return 'Ongoing, month-to-month';
     }
-    if (pricingStrategy = PricingStrategy.PRICING_STRATEGY_ONE_TIME) {
+    if (pricingStrategy == PricingStrategy.PRICING_STRATEGY_ONE_TIME) {
         if (planType == PlanType.PLAN_TYPE_TWELVE_WEEK_MARATHON) {
             return '12 weeks';
         }

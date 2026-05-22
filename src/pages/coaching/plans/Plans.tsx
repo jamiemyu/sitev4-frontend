@@ -1,19 +1,12 @@
 import React from 'react';
 import { usePlanData } from './hooks/usePlanData';
 import { Plan } from './PlanModel.tsx';
-import Loading from '../../../components/shared/Loading';
 
 import './Plans.css'
 
 const Plans: React.FC = () => {
-    const {
-        plans,
-        loading,
-        error,
-    } = usePlanData();
+    const { plans } = usePlanData();
 
-
-    // Helper to render individual user
     const renderPlan = (plan: Plan) => (
         <div key={plan.id} className="plan-card">
             <div className="plan-info">
@@ -36,11 +29,6 @@ const Plans: React.FC = () => {
             </div>
         </div>
     );
-
-    if (loading) {
-        return <Loading color="#DD7230" />;
-    }
-    if (error) return <div className="text-raisin-medium font-medium">Error: {error}</div>;
 
     return (
         <div className="plans-page">
