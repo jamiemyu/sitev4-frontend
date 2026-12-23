@@ -1,8 +1,7 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Navigate, Outlet, Routes, Route } from 'react-router-dom';
 import Layout from './components/shared/Layout';
 import About from './pages/coaching/about/About';
-import Plans from './pages/coaching/plans/Plans';
-import Contact from './pages/coaching/contact/Contact';
+import CoachingHome from './pages/coaching/home/CoachingHome';
 import Testimonials from './pages/coaching/testimonials/Testimonials';
 import Home from './pages/home/Home';
 import Resume from './pages/resume/Resume';
@@ -14,16 +13,20 @@ import './App.css'
 function App() {
   return (
     <Router>
-      <Layout>
-        <Routes>
+      <Routes>
+        {/* Coaching pages bring their own header and footer. */}
+        <Route path={PathName.PATH_NAME_COACHING} element={<CoachingHome />} />
+        <Route path={PathName.PATH_NAME_COACHING_ABOUT} element={<About />} />
+        {/* Plans and booking used to be separate pages. Keep their old links working. */}
+        <Route path={PathName.PATH_NAME_PLAN_OPTIONS} element={<Navigate to={`${PathName.PATH_NAME_COACHING}#plans`} replace />} />
+        <Route path={PathName.PATH_NAME_CONTACT} element={<Navigate to={`${PathName.PATH_NAME_COACHING}#book`} replace />} />
+
+        <Route element={<Layout><Outlet /></Layout>}>
           <Route path={PathName.PATH_NAME_HOME} element={<Home />} />
           <Route path={PathName.PATH_NAME_RESUME} element={<Resume />} />
-          <Route path={PathName.PATH_NAME_ABOUT} element={<About />} />
-          <Route path={PathName.PATH_NAME_PLAN_OPTIONS} element={<Plans />} />
           <Route path={PathName.PATH_NAME_TESTIMONIALS} element={<Testimonials />} />
-          <Route path={PathName.PATH_NAME_CONTACT} element={<Contact />} />
-        </Routes>
-      </Layout>
+        </Route>
+      </Routes>
     </Router>
   )
 }
