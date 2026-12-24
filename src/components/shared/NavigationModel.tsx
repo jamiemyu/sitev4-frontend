@@ -2,6 +2,7 @@ import { BookUser, LucideIcon, CalendarPlus, Medal, NotebookPen, ScrollText } fr
 
 enum PageName {
     PAGE_NAME_ABOUT = "About",
+    PAGE_NAME_COACHING = "Coaching",
     PAGE_NAME_CONTACT = "Contact",
     PAGE_NAME_HOME = "",
     PAGE_NAME_PLAN_OPTIONS = "Plan Options",
@@ -10,7 +11,8 @@ enum PageName {
 }
 
 enum PathName {
-    PATH_NAME_ABOUT = "/coaching",
+    PATH_NAME_COACHING = "/coaching",
+    PATH_NAME_COACHING_ABOUT = "/coaching/about",
     PATH_NAME_CONTACT = "/coaching/contact",
     PATH_NAME_HOME = "/",
     PATH_NAME_PLAN_OPTIONS = "/coaching/plans",
@@ -63,7 +65,7 @@ const MainMenuItems: MenuItem[] = [
     },
     {
         name: 'Coaching',
-        pageName: PageName.PAGE_NAME_ABOUT,
+        pageName: PageName.PAGE_NAME_COACHING,
         icon: Medal,
         color: 'text-blue'
     },

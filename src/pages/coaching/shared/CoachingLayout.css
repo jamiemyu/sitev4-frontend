@@ -1,0 +1,228 @@
+/* The rest of the site sits in a centered 1280px column. Coaching pages run edge to edge. */
+body:has(.coaching-site) {
+    display: block;
+}
+
+#root:has(.coaching-site) {
+    height: auto;
+    max-width: none;
+    text-align: left;
+}
+
+.coaching-site {
+    --coaching-ink: #3A2C32;
+    --coaching-body: #513E45;
+    --coaching-muted: #6B5560;
+    --coaching-link: #2F6165;
+    --coaching-plum: #60435B;
+    --coaching-tint: #F3ECF1;
+    --coaching-pale: #FAF7F9;
+    --coaching-peach: #FCEBDF;
+    --coaching-rule: #E3D6E0;
+    --font-heading: Lexend, "Noto Sans", sans-serif;
+    --font-text: Literata, Georgia, serif;
+    --font-small: Figtree, "Noto Sans", sans-serif;
+    background: #FFFFFF;
+    color: var(--coaching-ink);
+    color-scheme: light;
+    font-family: var(--font-small);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.coaching-site h1,
+.coaching-site h2,
+.coaching-site h3 {
+    color: var(--coaching-ink);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    margin: 0;
+}
+
+.coaching-site h2 {
+    font-size: clamp(30px, 3.6vw, 44px);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+.coaching-site h3 {
+    font-size: 21px;
+    letter-spacing: normal;
+    line-height: 1.6;
+}
+
+.coaching-site p {
+    color: inherit;
+    margin: 0;
+}
+
+.coaching-site .coaching-text {
+    color: var(--coaching-body);
+    font-family: var(--font-text);
+}
+
+.coaching-site a {
+    color: var(--coaching-link);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.coaching-site a:focus-visible,
+.coaching-site button:focus-visible,
+.coaching-site summary:focus-visible {
+    outline: 3px solid var(--coaching-link);
+    outline-offset: 3px;
+}
+
+.coaching-wrap {
+    box-sizing: border-box;
+    margin: 0 auto;
+    max-width: 1160px;
+    padding: 0 24px;
+}
+
+.coaching-section {
+    padding-bottom: 96px;
+    padding-top: 96px;
+}
+
+/* A heading on the left with its content beside it. */
+.coaching-split {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 72px;
+}
+
+.coaching-split > h2,
+.coaching-split-spacer {
+    flex: 1 1 260px;
+}
+
+.coaching-split-content {
+    flex: 2 1 320px;
+    margin: 0;
+    min-width: 0;
+}
+
+.coaching-columns {
+    display: grid;
+    gap: 40px 48px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    list-style: none;
+    margin: 48px 0 0;
+    padding: 0;
+}
+
+.coaching-columns h3 {
+    margin-bottom: 8px;
+}
+
+.coaching-photo {
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+}
+
+.coaching-site .coaching-button {
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: 600;
+    padding: 14px 24px;
+    text-decoration: none;
+}
+
+.coaching-site .coaching-button-primary {
+    background: #F2B48F;
+    color: var(--coaching-ink);
+}
+
+.coaching-site .coaching-button-outline {
+    border: 1px solid #B493AE;
+    color: var(--coaching-ink);
+    font-weight: 500;
+    padding: 13px 23px;
+}
+
+.coaching-site .coaching-button-plum {
+    background: var(--coaching-plum);
+    color: #FFFFFF;
+}
+
+.coaching-header {
+    background: var(--coaching-tint);
+}
+
+.coaching-header-row,
+.coaching-footer-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+    justify-content: space-between;
+}
+
+.coaching-header-row {
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.coaching-site .coaching-brand {
+    color: var(--coaching-ink);
+    font-family: var(--font-heading);
+    font-size: 18px;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.coaching-brand span {
+    color: var(--coaching-muted);
+    font-family: var(--font-small);
+    font-weight: 400;
+}
+
+.coaching-nav {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 16px;
+    gap: 0 24px;
+}
+
+.coaching-site .coaching-nav a {
+    color: var(--coaching-ink);
+    font-weight: 400;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.coaching-site .coaching-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.coaching-site .coaching-nav .coaching-nav-book {
+    color: var(--coaching-link);
+    font-weight: 500;
+}
+
+.coaching-footer {
+    background: var(--coaching-tint);
+    color: var(--coaching-body);
+}
+
+.coaching-footer-row {
+    font-size: 15px;
+    padding-bottom: 32px;
+    padding-top: 32px;
+}
+
+.coaching-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+}
+
+.coaching-site .coaching-footer-links a {
+    color: var(--coaching-ink);
+    font-weight: 400;
+    padding: 10px 0;
+}

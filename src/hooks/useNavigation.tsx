@@ -15,7 +15,9 @@ export const useNavigation = () => {
         } else if (pageName == PageName.PAGE_NAME_CONTACT) {
             return PathName.PATH_NAME_CONTACT;
         } else if (pageName == PageName.PAGE_NAME_ABOUT) {
-            return PathName.PATH_NAME_ABOUT;
+            return PathName.PATH_NAME_COACHING_ABOUT;
+        } else if (pageName == PageName.PAGE_NAME_COACHING) {
+            return PathName.PATH_NAME_COACHING;
         } else if (pageName == PageName.PAGE_NAME_RESUME) {
             return PathName.PATH_NAME_RESUME;
         }
@@ -27,8 +29,10 @@ export const useNavigation = () => {
             return PageName.PAGE_NAME_PLAN_OPTIONS;
         } else if (path === PathName.PATH_NAME_CONTACT) {
             return PageName.PAGE_NAME_CONTACT;
-        } else if (path === PathName.PATH_NAME_ABOUT) {
+        } else if (path === PathName.PATH_NAME_COACHING_ABOUT) {
             return PageName.PAGE_NAME_ABOUT;
+        } else if (path === PathName.PATH_NAME_COACHING) {
+            return PageName.PAGE_NAME_COACHING;
         } else if (path === PathName.PATH_NAME_RESUME) {
             return PageName.PAGE_NAME_RESUME;
         }
