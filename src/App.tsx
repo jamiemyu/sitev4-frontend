@@ -2,7 +2,6 @@ import { BrowserRouter as Router, Navigate, Outlet, Routes, Route } from 'react-
 import Layout from './components/shared/Layout';
 import About from './pages/coaching/about/About';
 import CoachingHome from './pages/coaching/home/CoachingHome';
-import Testimonials from './pages/coaching/testimonials/Testimonials';
 import Home from './pages/home/Home';
 import Resume from './pages/resume/Resume';
 import { PathName } from './components/shared/NavigationModel';
@@ -20,11 +19,12 @@ function App() {
         {/* Plans and booking used to be separate pages. Keep their old links working. */}
         <Route path={PathName.PATH_NAME_PLAN_OPTIONS} element={<Navigate to={`${PathName.PATH_NAME_COACHING}#plans`} replace />} />
         <Route path={PathName.PATH_NAME_CONTACT} element={<Navigate to={`${PathName.PATH_NAME_COACHING}#book`} replace />} />
+        {/* TODO: Bring back the Testimonials page once testimonials.json has real reviews. */}
+        <Route path={PathName.PATH_NAME_TESTIMONIALS} element={<Navigate to={PathName.PATH_NAME_COACHING} replace />} />
 
         <Route element={<Layout><Outlet /></Layout>}>
           <Route path={PathName.PATH_NAME_HOME} element={<Home />} />
           <Route path={PathName.PATH_NAME_RESUME} element={<Resume />} />
-          <Route path={PathName.PATH_NAME_TESTIMONIALS} element={<Testimonials />} />
         </Route>
       </Routes>
     </Router>
