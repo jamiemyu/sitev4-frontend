@@ -2,7 +2,7 @@ import React from 'react';
 import { InlineWidget } from 'react-calendly';
 import { Link } from 'react-router-dom';
 import { PathName } from '../../../components/shared/NavigationModel';
-import { CALENDLY_URL, CLIENT_QUOTE, EMAIL, RUNNING_PHOTO } from '../coachingContent';
+import { CALENDLY_URL, CLIENT_QUOTE, EMAIL, EXPERIENCE_QUOTE, RUNNING_PHOTO } from '../coachingContent';
 import CoachingLayout from '../shared/CoachingLayout';
 import CareerHill from './CareerHill';
 
@@ -26,10 +26,11 @@ const STEPS = [
     },
 ];
 
-const QUESTIONS = [
+const QUESTIONS: { question: string; answer: string; quote?: { text: string; name: string } }[] = [
     {
         question: 'Do I need to be fast, or experienced?',
         answer: "No. First-time marathoners are welcome, and I'll build your training around where you are now.",
+        quote: EXPERIENCE_QUOTE,
     },
     {
         question: 'Am I locked in?',
@@ -136,7 +137,7 @@ const CoachingHome: React.FC = () => (
         {CLIENT_QUOTE && (
             <section className="home-quote">
                 <figure className="coaching-wrap">
-                    <blockquote>{CLIENT_QUOTE.text}</blockquote>
+                    <blockquote>“{CLIENT_QUOTE.text}”</blockquote>
                     <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
                 </figure>
             </section>
@@ -146,10 +147,16 @@ const CoachingHome: React.FC = () => (
             <div className="coaching-wrap coaching-section coaching-split">
                 <h2>Before you book</h2>
                 <div className="coaching-split-content">
-                    {QUESTIONS.map(({ question, answer }, index) => (
+                    {QUESTIONS.map(({ question, answer, quote }, index) => (
                         <details key={question} open={index === 0}>
                             <summary>{question}</summary>
                             <p className="coaching-text">{answer}</p>
+                            {quote && (
+                                <figure className="home-question-quote">
+                                    <blockquote className="coaching-text">“{quote.text}”</blockquote>
+                                    <figcaption>{quote.name}</figcaption>
+                                </figure>
+                            )}
                         </details>
                     ))}
                 </div>

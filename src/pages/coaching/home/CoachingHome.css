@@ -196,6 +196,21 @@
     margin-bottom: 16px;
 }
 
+.home-question-quote {
+    border-left: 3px solid #C3D2BD;
+    margin: 0 0 16px;
+    padding-left: 16px;
+}
+
+.home-question-quote blockquote {
+    margin: 0;
+}
+
+.home-question-quote figcaption {
+    font-size: 15px;
+    margin-top: 4px;
+}
+
 .home-book {
     background: var(--coaching-peach);
 }

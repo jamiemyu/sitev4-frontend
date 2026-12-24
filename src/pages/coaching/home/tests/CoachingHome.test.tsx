@@ -21,6 +21,13 @@ describe('CoachingHome', () => {
         expect(screen.getByText('$100')).toBeInTheDocument();
     });
 
+    test('shows the client quotes', () => {
+        render(<MemoryRouter><CoachingHome /></MemoryRouter>);
+        expect(screen.getByText(/so much more than just a training plan/)).toBeInTheDocument();
+        expect(screen.getByText('Dale E., Napa Half Marathon 1:28:21, CIM 3:18:38')).toBeInTheDocument();
+        expect(screen.getByText(/Anyone can work with Jamie/)).toBeInTheDocument();
+    });
+
     test('shows the booking calendar', () => {
         render(<MemoryRouter><CoachingHome /></MemoryRouter>);
         expect(screen.getByTestId('calendly')).toHaveTextContent('https://calendly.com/jamieminyu/30min');
