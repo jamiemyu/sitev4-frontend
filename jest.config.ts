@@ -12,6 +12,7 @@ const config: Config = {
   setupFiles: ['./test/setupFiles.ts'],
   moduleNameMapper: {
     '\\.(css|less|scss|sass)$': '<rootDir>/test/styleMock.ts',
+    '\\.(jpg|jpeg|png|webp)$': '<rootDir>/test/imageMock.ts',
   },
 };
 

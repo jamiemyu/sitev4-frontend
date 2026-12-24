@@ -137,8 +137,11 @@ const CoachingHome: React.FC = () => (
         {CLIENT_QUOTE && (
             <section className="home-quote">
                 <figure className="coaching-wrap">
-                    <blockquote>“{CLIENT_QUOTE.text}”</blockquote>
-                    <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
+                    {CLIENT_QUOTE.photo && <img src={CLIENT_QUOTE.photo.src} alt={CLIENT_QUOTE.photo.alt} />}
+                    <div>
+                        <blockquote>“{CLIENT_QUOTE.text}”</blockquote>
+                        <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
+                    </div>
                 </figure>
             </section>
         )}

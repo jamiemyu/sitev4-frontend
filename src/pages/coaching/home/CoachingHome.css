@@ -157,8 +157,23 @@
 }
 
 .home-quote figure {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 56px;
     padding-bottom: 80px;
     padding-top: 80px;
+}
+
+.home-quote img {
+    border-radius: 50%;
+    height: 200px;
+    object-fit: cover;
+    width: 200px;
+}
+
+.home-quote figure > div {
+    flex: 1 1 320px;
 }
 
 .home-quote blockquote {
