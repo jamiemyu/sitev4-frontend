@@ -26,4 +26,17 @@ export const STORY_PHOTOS: { photo: Photo | null; caption: string }[] = [
     { photo: null, caption: 'Racing with the Impalas' },
 ];
 
-export const CLIENT_QUOTE: Quote | null = null;
+// Shown between the "I run competitively" and "Before you book" sections.
+export const CLIENT_QUOTE: Quote | null = {
+    text: "It's so much more than just a training plan. Jamie helped with strength training, drills, nutrition, gear, "
+        + 'race mindset, all in an approachable way.',
+    name: 'Dale E.',
+    detail: 'Napa Half Marathon 1:28:21, CIM\u00a03:18:38',
+};
+
+// Shown under "Do I need to be fast, or experienced?"
+export const EXPERIENCE_QUOTE = {
+    text: "Anyone can work with Jamie! From looking for your first 5K to qualifying for Boston, she's been there and can "
+        + 'adapt as needed.',
+    name: 'Dale E.',
+};
