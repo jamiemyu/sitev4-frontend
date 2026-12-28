@@ -2,7 +2,7 @@ import React from 'react';
 import { InlineWidget } from 'react-calendly';
 import { Link } from 'react-router-dom';
 import { PathName } from '../../../components/shared/NavigationModel';
-import { CALENDLY_URL, CLIENT_QUOTE, EMAIL, EXPERIENCE_QUOTE, RUNNING_PHOTO } from '../coachingContent';
+import { CALENDLY_URL, CLIENT_QUOTE, EMAIL, EXPERIENCE_QUOTE, INTRO_PHOTO } from '../coachingContent';
 import CoachingLayout from '../shared/CoachingLayout';
 import CareerHill from './CareerHill';
 
@@ -116,21 +116,12 @@ const CoachingHome: React.FC = () => (
             </div>
         </section>
 
-        <section className="coaching-wrap coaching-section home-about">
-            {RUNNING_PHOTO && <img className="coaching-photo home-about-photo" src={RUNNING_PHOTO.src} alt={RUNNING_PHOTO.alt} />}
-            <div className="home-about-text">
-                <h2>I run competitively and work full time, too</h2>
-                <p className="coaching-text">
-                    I know what it takes to train hard around a demanding career. Some weeks work runs late, sleep slips,
-                    or a key workout has to move. I've juggled both in my own training, and I'll help you do it in yours.
-                </p>
-                <p className="coaching-text">
-                    I also know what it's like to do all of that as a woman, and I coach with that in mind.
-                </p>
-                <p className="coaching-text">
-                    You'll always know what a workout is for, and what to do when you can't fit it in.
-                </p>
-                <Link to={PathName.PATH_NAME_COACHING_ABOUT}>More about me</Link>
+        <section className="coaching-wrap home-about">
+            {INTRO_PHOTO && <img src={INTRO_PHOTO.src} alt={INTRO_PHOTO.alt} />}
+            <div>
+                <h2>Hi, I'm Jamie.</h2>
+                <p className="coaching-text">I help runners stay in the sport they love.</p>
+                <Link to={PathName.PATH_NAME_COACHING_ABOUT}>Read my story</Link>
             </div>
         </section>
 

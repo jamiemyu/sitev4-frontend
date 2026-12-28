@@ -1,7 +1,7 @@
 // Links and content that is still on its way. Anything set to null is left off the site until it's filled in.
 
 import dale from '../../assets/coaching/dale.jpg';
-import jamieCim from '../../assets/coaching/jamie-cim.jpg';
+import jamie3rdStreet from '../../assets/coaching/jamie-3rd-street.jpg';
 import jamiePortrait from '../../assets/coaching/jamie-portrait.jpg';
 import jamieRoad from '../../assets/coaching/jamie-road.jpg';
 import jamieSantaRosa from '../../assets/coaching/jamie-santa-rosa.jpg';
@@ -25,9 +25,10 @@ export interface Quote {
     photo?: Photo;
 }
 
-export const RUNNING_PHOTO: Photo | null = {
-    src: jamieCim,
-    alt: 'Jamie smiling as she runs past the crowd at the California International Marathon',
+// Beside the short introduction on the home page.
+export const INTRO_PHOTO: Photo | null = {
+    src: jamie3rdStreet,
+    alt: 'Jamie smiling with her arms crossed in a 3rd Street Boxing Gym shirt',
 };
 export const PORTRAIT_PHOTO: Photo | null = {
     src: jamiePortrait,
@@ -49,7 +50,7 @@ export const STORY_PHOTOS: { photo: Photo | null; caption: string }[] = [
     },
 ];
 
-// Shown between the "I run competitively" and "Before you book" sections.
+// Shown between the introduction and "Before you book" sections.
 export const CLIENT_QUOTE: Quote | null = {
     text: "It's so much more than just a training plan. Jamie helped with strength training, drills, nutrition, gear, "
         + 'race mindset, all in an approachable way.',

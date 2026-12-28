@@ -125,31 +125,34 @@
     align-items: center;
     display: flex;
     flex-wrap: wrap;
-    gap: 48px 72px;
+    gap: 24px 56px;
+    padding-bottom: 72px;
+    padding-top: 72px;
 }
 
-.home-about-photo {
-    aspect-ratio: 4 / 5;
-    flex: 1 1 300px;
-    max-height: 560px;
-    min-width: 0;
-    width: 100%;
+.home-about img {
+    border-radius: 50%;
+    height: 200px;
+    object-fit: cover;
+    width: 200px;
 }
 
-.home-about-text {
-    align-items: flex-start;
-    display: flex;
-    flex: 1.2 1 320px;
-    flex-direction: column;
-    gap: 20px;
+.home-about > div {
+    flex: 1 1 280px;
 }
 
-.home-about-text p {
-    max-width: 34em;
+.coaching-site .home-about h2 {
+    font-size: clamp(26px, 3vw, 36px);
 }
 
-.home-about-text > a {
-    padding: 8px 0;
+.coaching-site .home-about p {
+    font-size: 19px;
+    margin-top: 8px;
+}
+
+.home-about a {
+    display: inline-block;
+    padding: 10px 0;
 }
 
 .home-quote {
