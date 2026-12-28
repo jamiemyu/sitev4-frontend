@@ -70,14 +70,9 @@ const About: React.FC = () => {
 
             <section className="coaching-wrap coaching-section coaching-split">
                 <h2>How I got here</h2>
-                {storyPhotos.length === 0 ? (
-                    <div className="coaching-split-content about-story">
-                        {BACKGROUND_STORY}
-                        {PERSONAL_STORY}
-                    </div>
-                ) : (
-                    <>
-                        <div className="coaching-split-content about-story">{BACKGROUND_STORY}</div>
+                <div className="coaching-split-content about-story">
+                    {BACKGROUND_STORY}
+                    {storyPhotos.length > 0 && (
                         <div className="about-photos">
                             {storyPhotos.map(({ photo, caption }) => (
                                 <figure key={caption}>
@@ -86,10 +81,9 @@ const About: React.FC = () => {
                                 </figure>
                             ))}
                         </div>
-                        <div className="coaching-split-spacer" aria-hidden="true" />
-                        <div className="coaching-split-content about-story">{PERSONAL_STORY}</div>
-                    </>
-                )}
+                    )}
+                    {PERSONAL_STORY}
+                </div>
             </section>
 
             <section className="about-principles">

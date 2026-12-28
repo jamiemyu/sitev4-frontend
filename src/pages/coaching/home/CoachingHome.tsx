@@ -2,7 +2,7 @@ import React from 'react';
 import { InlineWidget } from 'react-calendly';
 import { Link } from 'react-router-dom';
 import { PathName } from '../../../components/shared/NavigationModel';
-import { CALENDLY_URL, CLIENT_QUOTE, EMAIL, RUNNING_PHOTO } from '../coachingContent';
+import { CALENDLY_URL, CLIENT_QUOTE, EMAIL, EXPERIENCE_QUOTE, INTRO_PHOTO } from '../coachingContent';
 import CoachingLayout from '../shared/CoachingLayout';
 import CareerHill from './CareerHill';
 
@@ -26,10 +26,11 @@ const STEPS = [
     },
 ];
 
-const QUESTIONS = [
+const QUESTIONS: { question: string; answer: string; quote?: { text: string; name: string } }[] = [
     {
         question: 'Do I need to be fast, or experienced?',
         answer: "No. First-time marathoners are welcome, and I'll build your training around where you are now.",
+        quote: EXPERIENCE_QUOTE,
     },
     {
         question: 'Am I locked in?',
@@ -77,6 +78,18 @@ const CoachingHome: React.FC = () => (
             </ol>
         </section>
 
+        {CLIENT_QUOTE && (
+            <section className="home-quote">
+                <figure className="coaching-wrap">
+                    {CLIENT_QUOTE.photo && <img src={CLIENT_QUOTE.photo.src} alt={CLIENT_QUOTE.photo.alt} />}
+                    <div>
+                        <blockquote>“{CLIENT_QUOTE.text}”</blockquote>
+                        <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
+                    </div>
+                </figure>
+            </section>
+        )}
+
         <section id="plans" className="home-plans">
             <div className="coaching-wrap coaching-section">
                 <h2>Plans and prices</h2>
@@ -115,41 +128,29 @@ const CoachingHome: React.FC = () => (
             </div>
         </section>
 
-        <section className="coaching-wrap coaching-section home-about">
-            {RUNNING_PHOTO && <img className="coaching-photo home-about-photo" src={RUNNING_PHOTO.src} alt={RUNNING_PHOTO.alt} />}
-            <div className="home-about-text">
-                <h2>I run competitively and work full time, too</h2>
-                <p className="coaching-text">
-                    I know what it takes to train hard around a demanding career. Some weeks work runs late, sleep slips,
-                    or a key workout has to move. I've juggled both in my own training, and I'll help you do it in yours.
-                </p>
-                <p className="coaching-text">
-                    I also know what it's like to do all of that as a woman, and I coach with that in mind.
-                </p>
-                <p className="coaching-text">
-                    You'll always know what a workout is for, and what to do when you can't fit it in.
-                </p>
-                <Link to={PathName.PATH_NAME_COACHING_ABOUT}>More about me</Link>
+        <section className="coaching-wrap home-about">
+            {INTRO_PHOTO && <img src={INTRO_PHOTO.src} alt={INTRO_PHOTO.alt} />}
+            <div>
+                <h2>Hi, I'm Jamie.</h2>
+                <p className="coaching-text">I help runners stay in the sport they love.</p>
+                <Link to={PathName.PATH_NAME_COACHING_ABOUT}>Read my story</Link>
             </div>
         </section>
 
-        {CLIENT_QUOTE && (
-            <section className="home-quote">
-                <figure className="coaching-wrap">
-                    <blockquote>{CLIENT_QUOTE.text}</blockquote>
-                    <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
-                </figure>
-            </section>
-        )}
-
-        <section className={`home-questions ${CLIENT_QUOTE ? '' : 'home-questions-tinted'}`}>
+        <section className="home-questions">
             <div className="coaching-wrap coaching-section coaching-split">
                 <h2>Before you book</h2>
                 <div className="coaching-split-content">
-                    {QUESTIONS.map(({ question, answer }, index) => (
+                    {QUESTIONS.map(({ question, answer, quote }, index) => (
                         <details key={question} open={index === 0}>
                             <summary>{question}</summary>
                             <p className="coaching-text">{answer}</p>
+                            {quote && (
+                                <figure className="home-question-quote">
+                                    <blockquote className="coaching-text">“{quote.text}”</blockquote>
+                                    <figcaption>{quote.name}</figcaption>
+                                </figure>
+                            )}
                         </details>
                     ))}
                 </div>

@@ -47,10 +47,9 @@
 
 .about-photos {
     display: grid;
-    flex: 1 1 100%;
-    gap: 24px;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    padding: 16px 0;
+    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 8px 0;
 }
 
 .about-photos figure {
@@ -64,8 +63,9 @@
 
 .about-photos figcaption {
     color: var(--coaching-body);
-    font-size: 15px;
-    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-top: 8px;
 }
 
 .about-principles {
