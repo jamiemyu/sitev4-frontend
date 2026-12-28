@@ -52,20 +52,9 @@
     padding: 8px 0;
 }
 
-.about-photos figure {
-    margin: 0;
-}
-
 .about-photos img {
     aspect-ratio: 4 / 5;
     width: 100%;
-}
-
-.about-photos figcaption {
-    color: var(--coaching-body);
-    font-size: 13px;
-    line-height: 1.4;
-    margin-top: 8px;
 }
 
 .about-principles {

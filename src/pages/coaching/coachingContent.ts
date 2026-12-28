@@ -35,19 +35,10 @@ export const PORTRAIT_PHOTO: Photo | null = {
     alt: 'Jamie laughing during a trail race',
 };
 
-export const STORY_PHOTOS: { photo: Photo | null; caption: string }[] = [
-    {
-        photo: { src: jamieTeaching, alt: 'Jamie wearing a headset mic and holding a kettlebell while teaching a class' },
-        caption: 'Teaching at 3rd Street Boxing Gym',
-    },
-    {
-        photo: { src: jamieRoad, alt: 'Jamie running on a road beside the water in an Impala Racing Team top' },
-        caption: 'Running in my Impala kit',
-    },
-    {
-        photo: { src: jamieSantaRosa, alt: 'Jamie running past spectators at the Santa Rosa Half Marathon' },
-        caption: 'Santa Rosa Half Marathon, 2024',
-    },
+export const STORY_PHOTOS: Photo[] = [
+    { src: jamieTeaching, alt: 'Jamie wearing a headset mic and holding a kettlebell while teaching a class' },
+    { src: jamieRoad, alt: 'Jamie running on a road beside the water in an Impala Racing Team top' },
+    { src: jamieSantaRosa, alt: 'Jamie running past spectators at the Santa Rosa Half Marathon' },
 ];
 
 // Shown on the home page, just above "Plans and prices".
