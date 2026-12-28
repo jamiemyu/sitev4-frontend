@@ -50,7 +50,7 @@ export const STORY_PHOTOS: { photo: Photo | null; caption: string }[] = [
     },
 ];
 
-// Shown between the introduction and "Before you book" sections.
+// Shown on the home page, just above "Plans and prices".
 export const CLIENT_QUOTE: Quote | null = {
     text: "It's so much more than just a training plan. Jamie helped with strength training, drills, nutrition, gear, "
         + 'race mindset, all in an approachable way.',

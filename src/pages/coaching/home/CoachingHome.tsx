@@ -78,6 +78,18 @@ const CoachingHome: React.FC = () => (
             </ol>
         </section>
 
+        {CLIENT_QUOTE && (
+            <section className="home-quote">
+                <figure className="coaching-wrap">
+                    {CLIENT_QUOTE.photo && <img src={CLIENT_QUOTE.photo.src} alt={CLIENT_QUOTE.photo.alt} />}
+                    <div>
+                        <blockquote>“{CLIENT_QUOTE.text}”</blockquote>
+                        <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
+                    </div>
+                </figure>
+            </section>
+        )}
+
         <section id="plans" className="home-plans">
             <div className="coaching-wrap coaching-section">
                 <h2>Plans and prices</h2>
@@ -125,19 +137,7 @@ const CoachingHome: React.FC = () => (
             </div>
         </section>
 
-        {CLIENT_QUOTE && (
-            <section className="home-quote">
-                <figure className="coaching-wrap">
-                    {CLIENT_QUOTE.photo && <img src={CLIENT_QUOTE.photo.src} alt={CLIENT_QUOTE.photo.alt} />}
-                    <div>
-                        <blockquote>“{CLIENT_QUOTE.text}”</blockquote>
-                        <figcaption>{CLIENT_QUOTE.name}, {CLIENT_QUOTE.detail}</figcaption>
-                    </div>
-                </figure>
-            </section>
-        )}
-
-        <section className={`home-questions ${CLIENT_QUOTE ? '' : 'home-questions-tinted'}`}>
+        <section className="home-questions">
             <div className="coaching-wrap coaching-section coaching-split">
                 <h2>Before you book</h2>
                 <div className="coaching-split-content">
