@@ -167,7 +167,8 @@ const CoachingHome: React.FC = () => (
                     </p>
                 </div>
                 <div className="home-book-calendar">
-                    <InlineWidget url={CALENDLY_URL} styles={{ height: '700px' }} />
+                    {/* Tall enough for a six-week month plus the time zone, so the calendar doesn't scroll inside the page. */}
+                    <InlineWidget url={CALENDLY_URL} styles={{ height: '860px' }} />
                 </div>
             </div>
         </section>
