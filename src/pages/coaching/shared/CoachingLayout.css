@@ -93,8 +93,7 @@ body:has(.coaching-site) {
     gap: 32px 72px;
 }
 
-.coaching-split > h2,
-.coaching-split-spacer {
+.coaching-split > h2 {
     flex: 1 1 260px;
 }
 

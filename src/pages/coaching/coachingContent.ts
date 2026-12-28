@@ -1,10 +1,10 @@
 // Links and content that is still on its way. Anything set to null is left off the site until it's filled in.
 
 import dale from '../../assets/coaching/dale.jpg';
-import jamieBay from '../../assets/coaching/jamie-bay.jpg';
 import jamieCim from '../../assets/coaching/jamie-cim.jpg';
 import jamiePortrait from '../../assets/coaching/jamie-portrait.jpg';
 import jamieSantaRosa from '../../assets/coaching/jamie-santa-rosa.jpg';
+import jamieTeaching from '../../assets/coaching/jamie-teaching.jpg';
 import jamieTrack from '../../assets/coaching/jamie-track.jpg';
 
 export const CALENDLY_URL = 'https://calendly.com/jamieminyu/30min';
@@ -36,16 +36,16 @@ export const PORTRAIT_PHOTO: Photo | null = {
 
 export const STORY_PHOTOS: { photo: Photo | null; caption: string }[] = [
     {
-        photo: { src: jamieSantaRosa, alt: 'Jamie running past spectators at the Santa Rosa Half Marathon' },
-        caption: 'Santa Rosa Half Marathon, 2024',
+        photo: { src: jamieTeaching, alt: 'Jamie wearing a headset mic and holding a kettlebell while teaching a class' },
+        caption: 'Teaching at 3rd Street Boxing Gym',
     },
     {
         photo: { src: jamieTrack, alt: 'Jamie racing on a track in an Impala Racing Team top' },
         caption: 'Racing on the track with the Impalas',
     },
     {
-        photo: { src: jamieBay, alt: 'Jamie running on a path beside the water in an Impala Racing Team top' },
-        caption: 'Running by the water in my Impala kit',
+        photo: { src: jamieSantaRosa, alt: 'Jamie running past spectators at the Santa Rosa Half Marathon' },
+        caption: 'Santa Rosa Half Marathon, 2024',
     },
 ];
 
