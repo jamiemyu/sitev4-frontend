@@ -58,8 +58,6 @@ const PERSONAL_STORY = (
 );
 
 const About: React.FC = () => {
-    const storyPhotos = STORY_PHOTOS.filter(({ photo }) => photo !== null);
-
     return (
         <CoachingLayout title="About Jamie Yu | Run coaching">
             <section className="about-hero">
@@ -72,13 +70,10 @@ const About: React.FC = () => {
                 <h2>How I got here</h2>
                 <div className="coaching-split-content about-story">
                     {BACKGROUND_STORY}
-                    {storyPhotos.length > 0 && (
+                    {STORY_PHOTOS.length > 0 && (
                         <div className="about-photos">
-                            {storyPhotos.map(({ photo, caption }) => (
-                                <figure key={caption}>
-                                    <img className="coaching-photo" src={photo?.src} alt={photo?.alt} />
-                                    <figcaption>{caption}</figcaption>
-                                </figure>
+                            {STORY_PHOTOS.map(({ src, alt }) => (
+                                <img key={src} className="coaching-photo" src={src} alt={alt} />
                             ))}
                         </div>
                     )}
