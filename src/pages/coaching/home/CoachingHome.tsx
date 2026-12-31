@@ -13,7 +13,7 @@ const PLANS = `${PathName.PATH_NAME_COACHING}#plans`;
 
 const STEPS = [
     {
-        title: 'Start with your life',
+        title: 'Start with your goals',
         text: 'We talk about your goals, your running so far, and what the rest of your week looks like.',
     },
     {
